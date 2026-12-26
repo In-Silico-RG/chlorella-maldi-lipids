@@ -1,0 +1,22 @@
+01f — Giraldo Dávila 2020 (UIS MSc thesis), Tables 1-2, cocoa and sunflower oil, MALDI-TOF (DHB), positive ions
+  printed name inconsistent: [PC (18:0, 18:0)+Na+] at 784.582 -> PC 34:0 (C42H84NO8P)
+  rows 17: TAG 7 (cocoa 3, sunflower oil 4), PC 8, LPC 2
+  printed exact mass consistent with the formula from the name (±0.015 Da): 16 of 17
+  recomputed |error| vs printed error: max difference 5.2 ppm (printed values rounded; the printed m/z have 3 decimals)
+     1 TAG 50:1         [M+Na]+  exp 855.745  exact 855.741  formula 855.7412  printed   4.7 ppm  recomputed   +4.7  C53H100O6  yes
+     2 TAG 52:1         [M+Na]+  exp 883.777  exact 883.772  formula 883.7725  printed   5.7 ppm  recomputed   +5.7  C55H104O6  yes
+     3 TAG 54:1         [M+Na]+  exp 911.808  exact 911.803  formula 911.8038  printed   5.5 ppm  recomputed   +5.5  C57H108O6  yes
+     4 TAG 52:3         [M+Na]+  exp 879.743  exact 879.741  formula 879.7412  printed   2.3 ppm  recomputed   +2.3  C55H100O6  yes
+     5 TAG 54:5         [M+Na]+  exp 903.746  exact 903.741  formula 903.7412  printed   5.5 ppm  recomputed   +5.5  C57H100O6  yes
+     6 TAG 54:4         [M+Na]+  exp 905.758  exact 905.756  formula 905.7569  printed   2.2 ppm  recomputed   +2.2  C57H102O6  yes
+     7 TAG 54:3         [M+Na]+  exp 907.774  exact 907.772  formula 907.7725  printed   2.2 ppm  recomputed   +2.2  C57H104O6  yes
+     8 LPC 16:0         [M+H]+   exp 496.331  exact 496.339  formula 496.3398  printed  16.1 ppm  recomputed  -16.1  C24H50NO7P  yes
+     9 LPC 18:1         [M+H]+   exp 522.350  exact 522.355  formula 522.3554  printed   9.6 ppm  recomputed   -9.6  C26H52NO7P  yes
+    10 PC 18:2,16:0     [M+H]+   exp 758.565  exact 758.569  formula 758.5694  printed   5.3 ppm  recomputed   -5.3  C42H80NO8P  yes
+    11 PC 18:1,16:0     [M+H]+   exp 760.580  exact 760.585  formula 760.5851  printed   6.6 ppm  recomputed   -6.6  C42H82NO8P  yes
+    12 PC 18:2,16:0     [M+Na]+  exp 780.561  exact 780.551  formula 780.5514  printed  12.8 ppm  recomputed  +12.8  C42H80NO8P  yes
+    13 PC 18:1,16:0     [M+Na]+  exp 782.560  exact 782.567  formula 782.5670  printed   8.9 ppm  recomputed   -8.9  C42H82NO8P  yes
+    14 PC 18:0,18:0     [M+Na]+  exp 784.582  exact 784.582  formula 812.6140  printed   5.2 ppm  recomputed   +0.0  C42H84NO8P  NO
+    15 PC 18:1,18:0     [M+H]+   exp 788.619  exact 788.616  formula 788.6164  printed   3.8 ppm  recomputed   +3.8  C44H86NO8P  yes
+    16 PC 18:0,18:2     [M+H]+   exp 786.608  exact 786.600  formula 786.6007  printed  10.2 ppm  recomputed  +10.2  C44H84NO8P  yes
+    17 PC 18:1,18:0     [M+Na]+  exp 810.591  exact 810.598  formula 810.5983  printed   8.6 ppm  recomputed   -8.6  C44H86NO8P  yes

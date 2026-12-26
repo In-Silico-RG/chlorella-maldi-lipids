@@ -1,0 +1,24 @@
+01c — Krismer et al. 2015, Table S2 (C. reinhardtii single cells, MALDI-FT-ICR, DHB)
+  rows 22; lipids 17; consistent (|ppm| < 2 with the formula used) 22
+    MGDG (34:7)                            [M+Na]+  C43H68O10      -0.27 ppm
+    MGDG (34:7)                            [M+K]+   C43H68O10      -0.12 ppm
+    DGDG(34:6)                             [M+Na]+  C49H80O15      -0.07 ppm
+    DGDG(34:5)                             [M+Na]+  C49H82O15      +0.03 ppm
+    DGDG(34:3)                             [M+Na]+  C49H86O15      +0.23 ppm
+    DGDG(34:2)                             [M+Na]+  C49H88O15      +0.25 ppm
+    DGTS (32:4)                            [M+H]+   C42H73NO7      -0.30 ppm
+    DGTS (32:3)                            [M+H]+   C42H75NO7      -0.52 ppm
+    DGTS (32:2)                            [M+H]+   C42H77NO7      +0.47 ppm
+    DGTS (32:1)                            [M+H]+   C42H79NO7      +0.25 ppm
+    DGTS (34:5)                            [M+H]+   C44H75NO7      -0.52 ppm
+    DGTS (34:4)                            [M+H]+   C44H77NO7      -0.41 ppm
+    DGTS (34:3)                            [M+H]+   C44H79NO7      -0.35 ppm
+    DGTS (34:2)                            [M+H]+   C44H81NO7      +0.07 ppm
+    DGTS (36:5)                            [M+H]+   C46H79NO7      -0.47 ppm
+    DGTS (36:4)                            [M+H]+   C46H81NO7      -0.47 ppm
+    DGTS (36:3)                            [M+H]+   C46H83NO7      -0.32 ppm  (printed formula corrected)
+    Chlorophyll a (-Mg2++3H+)              [M+H]+   C55H74N4O5     -0.08 ppm
+    Chlorophyll b (-Mg2++3H+)              [M+H]+   C55H72N4O6     +0.47 ppm
+    Carotenoid (Canthaxanthin)             [M+H]+   C40H52O2       +0.54 ppm  (printed formula corrected)
+    Carotenoid (Fritschellaxanthin)        [M+H]+   C40H54O3       +0.82 ppm
+    Carotenoid (Violaxanthin/Neoxanthin)   [M+H]+   C40H56O4       +0.54 ppm

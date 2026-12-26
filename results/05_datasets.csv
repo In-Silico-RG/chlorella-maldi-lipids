@@ -1,0 +1,7 @@
+Dataset,Organism,Instrument,Ions,Lipid peaks,"Reported |Δ| (ppm, median)",Typical window (ppm),Source
+Calderón 2024,Chlorella vulgaris,"MALDI-TOF, DCTB",+,40,9.3,20,"Anal. Methods 16:5652; tables of Claro Trillos 2023 (UIS thesis), Tables 3-5"
+Bianco 2024,Chlorella vulgaris,"MALDI-TOF, DAN/9AA",−,58,27.0,50,"Int. J. Mol. Sci. 25:5919, Table S2"
+Krismer 2015,Chlamydomonas reinhardtii (single cells),"MALDI-FT-ICR, DHB",+,17,0.3,5,"Appl. Environ. Microbiol., Table S2"
+Shanta 2020,Chlamydomonas reinhardtii (few cells),MALDI-TOF,+,81,58.0,50,"Anal. Chem. 92:6213, Table S1"
+Li 2022,Selenastrum capricornutum (single cells),MALDI-TOF,+,84,47.0,50,"Chem. Res. Toxicol. 35:606, Table S1"
+cocoa control,"Theobroma cacao, sunflower oil","MALDI-TOF, DHB",+,17,5.5,20,"Giraldo Dávila 2020 (UIS MSc thesis), Tables 1-2"

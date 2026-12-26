@@ -1,0 +1,42 @@
+05 — SYNTHESIS OF STEPS 1-4
+
+Table 1 — datasets
+      Dataset                                 Organism         Instrument Ions  Lipid peaks Reported |Δ| (ppm, median)  Typical window (ppm)
+Calderón 2024                       Chlorella vulgaris    MALDI-TOF, DCTB    +           40                        9.3                    20
+  Bianco 2024                       Chlorella vulgaris MALDI-TOF, DAN/9AA    −           58                       27.0                    50
+ Krismer 2015 Chlamydomonas reinhardtii (single cells)  MALDI-FT-ICR, DHB    +           17                        0.3                     5
+  Shanta 2020    Chlamydomonas reinhardtii (few cells)          MALDI-TOF    +           81                       58.0                    50
+      Li 2022 Selenastrum capricornutum (single cells)          MALDI-TOF    +           84                       47.0                    50
+cocoa control           Theobroma cacao, sunflower oil     MALDI-TOF, DHB    +           17                        5.5                    20
+
+Table 2 — results (lipid peaks; candidates = called lipid and lipid-like, median per peak)
+      Dataset  Lipid peaks  Printed formula found  Called lipid  Lipid-like (distance)  Category agrees Candidates, reported window Candidates, typical window
+Calderón 2024           40                     34            34                     34               34                         7.5                         21
+  Bianco 2024           58                     55            55                     50               55                          17                         40
+ Krismer 2015           17                     17            17                     17               15                           3                          5
+  Shanta 2020           81                     80            80                     80               77                          99                         75
+      Li 2022           84                     84            84                     84               80                        74.5                       75.5
+cocoa control           17                     17            17                     17               17                           7                         22
+
+Table S1 — printed formulas whose predicted category differs: 9
+  Krismer 2015 #7   DGTS (32:4)            C42H73NO7    Glycerolipids → Prenol Lipids (no; set Prenol Lipids)
+  Krismer 2015 #10  DGTS (32:1)            C42H79NO7    Glycerolipids → Sphingolipids (no; set nan)
+  Shanta 2020  #21  DGDG 34:8              C49H76O15    Glycerolipids → Polyketides (no; set Polyketides)
+  Shanta 2020  #30  DGDG 34:8              C49H76O15    Glycerolipids → Polyketides (no; set Polyketides)
+  Shanta 2020  #80  DGTS 32:1              C42H79NO7    Glycerolipids → Sphingolipids (no; set nan)
+  Li 2022      #66  TAG 50:11              C53H80O6     Glycerolipids → Prenol Lipids (no; set Prenol Lipids)
+  Li 2022      #68  MGDG 38:10             C47H70O10    Glycerolipids → Fatty Acyls (no; set Fatty Acyls|Prenol Lipids)
+  Li 2022      #77  MGDG 36:11             C45H64O10    Glycerolipids → Prenol Lipids (no; set Prenol Lipids)
+  Li 2022      #83  MGDG 32:7              C41H64O10    Glycerolipids → Sterol Lipids (no; set Sterol Lipids|Prenol Lipids)
+
+Peaks published as another class with a GL05/GL07 candidate called lipid and lipid-like (reported window): 46 of 186 eligible peaks (not published as GL05/GL07)
+  Calderón 2024: 8 of 40 eligible (40 lipid peaks)
+  Bianco 2024: 12 of 45 eligible (58 lipid peaks)
+  Krismer 2015: 0 of 0 eligible (17 lipid peaks)
+  Shanta 2020: 14 of 35 eligible (81 lipid peaks)
+  Li 2022: 12 of 49 eligible (84 lipid peaks)
+  cocoa control: 0 of 17 eligible (17 lipid peaks)
+
+Fig. 1 — left out (formula inconsistent with the printed theoretical m/z): Shanta 2020 #81 DGTS 34:4 [M-CO2+H]+ (window 2998 ppm); Li 2022 #1 DGDG 38:8 [M+Na]+ (window 36 ppm); Li 2022 #2 DGDG 38:9 [M+Na]+ (window 52 ppm); Li 2022 #7 DGDG 36:6 [M+Na]+ (window 27 ppm); Li 2022 #9 DGDG 36:8 [M+Na]+ (window 49 ppm); Li 2022 #10 DGDG 36:9 [M+Na]+ (window 55 ppm); Li 2022 #11 DGDG 36:10 [M+Na]+ (window 51 ppm); Li 2022 #19 TAG 56:7 [M+Na]+ (window 72 ppm); Li 2022 #28 TAG 56:12 [M+Na]+ (window 42 ppm); Li 2022 #49 TAG 52:2 [M+Na]+ (window 21 ppm); Li 2022 #50 TAG 52:10 [M+K]+ (window 193 ppm); Li 2022 #75 MGDG 36:9 [M+Na]+ (window 45 ppm)
+Fig. 1 — windows above 100 ppm: 45 ({'Li 2022': 11, 'Shanta 2020': 34}); printed m/z far from the formula (systematic in Shanta 2020: measured below theory)
+Fig. 1 — 285 lipid peaks with a window; Spearman ρ(window, candidates) = 0.85

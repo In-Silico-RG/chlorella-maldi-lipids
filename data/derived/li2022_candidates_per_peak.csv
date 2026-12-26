@@ -1,0 +1,169 @@
+peak,table,kind,compound,printed_ion,printed_formula,consistent,window,ppm,n_library,n_valid_chnops,n_lipidmaps_categories,lipidmaps_categories,printed_formula_found
+1,Table S1,lipid,DGDG 38:8,[M+Na]+,C53H84O15,NO,reported,35.584,18,2981,2,Glycerophospholipids;Polyketides,yes
+1,Table S1,lipid,DGDG 38:8,[M+Na]+,C53H84O15,NO,typical,50.0,24,4154,2,Glycerophospholipids;Polyketides,yes
+2,Table S1,lipid,DGDG 38:9,[M+Na]+,C53H82O15,NO,reported,51.596,22,4221,2,Glycerolipids;Glycerophospholipids,yes
+2,Table S1,lipid,DGDG 38:9,[M+Na]+,C53H82O15,NO,typical,50.0,22,4086,2,Glycerolipids;Glycerophospholipids,yes
+3,Table S1,lipid,DGDG 36:4,[M+K]+,C51H88O15,yes,reported,10.604,8,893,1,Glycerolipids,yes
+3,Table S1,lipid,DGDG 36:4,[M+K]+,C51H88O15,yes,typical,50.0,31,4263,2,Glycerolipids;Glycerophospholipids,yes
+4,Table S1,lipid,DGDG 36:5,[M+K]+,C51H86O15,yes,reported,15.615,11,1361,0,,yes
+4,Table S1,lipid,DGDG 36:5,[M+K]+,C51H86O15,yes,typical,50.0,32,4374,1,Glycerophospholipids,yes
+5,Table S1,lipid,DGDG 36:6,[M+K]+,C51H84O15,yes,reported,11.625,4,1100,1,Glycerolipids,yes
+5,Table S1,lipid,DGDG 36:6,[M+K]+,C51H84O15,yes,typical,50.0,29,4663,3,Glycerolipids;Glycerophospholipids;Sphingolipids,yes
+6,Table S1,lipid,DGDG 36:7,[M+K]+,C51H82O15,yes,reported,17.636,6,1690,1,Glycerolipids,yes
+6,Table S1,lipid,DGDG 36:7,[M+K]+,C51H82O15,yes,typical,50.0,27,4751,2,Glycerolipids;Glycerophospholipids,yes
+7,Table S1,lipid,DGDG 36:6,[M+Na]+,C51H84O15,NO,reported,26.711,14,2017,3,Glycerolipids;Glycerophospholipids;Sphingolipids,yes
+7,Table S1,lipid,DGDG 36:6,[M+Na]+,C51H84O15,NO,typical,50.0,27,3794,3,Glycerolipids;Glycerophospholipids;Sphingolipids,yes
+8,Table S1,lipid,DGDG 36:7,[M+Na]+,C51H82O15,yes,reported,52.724,21,3842,2,Glycerolipids;Glycerophospholipids,yes
+8,Table S1,lipid,DGDG 36:7,[M+Na]+,C51H82O15,yes,typical,50.0,19,3644,2,Glycerolipids;Glycerophospholipids,yes
+9,Table S1,lipid,DGDG 36:8,[M+Na]+,C51H80O15,NO,reported,48.734,26,3810,2,Glycerolipids;Glycerophospholipids,yes
+9,Table S1,lipid,DGDG 36:8,[M+Na]+,C51H80O15,NO,typical,50.0,29,3902,2,Glycerolipids;Glycerophospholipids,yes
+10,Table S1,lipid,DGDG 36:9,[M+Na]+,C51H78O15,NO,reported,54.746,34,4330,2,Glycerolipids;Glycerophospholipids,yes
+10,Table S1,lipid,DGDG 36:9,[M+Na]+,C51H78O15,NO,typical,50.0,31,3952,2,Glycerolipids;Glycerophospholipids,yes
+11,Table S1,lipid,DGDG 36:10,[M+Na]+,C51H76O15,NO,reported,50.757,29,4183,2,Glycerolipids;Glycerophospholipids,yes
+11,Table S1,lipid,DGDG 36:10,[M+Na]+,C51H76O15,NO,typical,50.0,28,4123,2,Glycerolipids;Glycerophospholipids,yes
+12,Table S1,lipid,DGDG 34:5,[M+K]+,C49H82O15,yes,reported,38.767,20,3051,2,Fatty Acyls;Glycerophospholipids,yes
+12,Table S1,lipid,DGDG 34:5,[M+K]+,C49H82O15,yes,typical,50.0,29,3957,2,Fatty Acyls;Glycerophospholipids,yes
+13,Table S1,lipid,DGDG 34:6,[M+K]+,C49H80O15,yes,reported,55.779,31,4401,2,Glycerophospholipids;Prenol Lipids,yes
+13,Table S1,lipid,DGDG 34:6,[M+K]+,C49H80O15,yes,typical,50.0,29,3940,2,Glycerophospholipids;Prenol Lipids,yes
+14,Table S1,lipid,DGDG 34:7,[M+K]+,C49H78O15,yes,reported,50.79,30,4288,1,Glycerophospholipids,yes
+14,Table S1,lipid,DGDG 34:7,[M+K]+,C49H78O15,yes,typical,50.0,29,4224,1,Glycerophospholipids,yes
+15,Table S1,lipid,DGDG 34:1,[M+Na]+,C49H90O15,yes,reported,61.813,12,3118,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,yes
+15,Table S1,lipid,DGDG 34:1,[M+Na]+,C49H90O15,yes,typical,50.0,11,2491,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,no
+16,Table S1,lipid,DGDG 34:2,[M+Na]+,C49H88O15,yes,reported,57.824,17,3102,3,Glycerolipids;Glycerophospholipids;Prenol Lipids,yes
+16,Table S1,lipid,DGDG 34:2,[M+Na]+,C49H88O15,yes,typical,50.0,15,2667,3,Glycerolipids;Glycerophospholipids;Prenol Lipids,no
+17,Table S1,lipid,DGDG 34:3,[M+Na]+,C49H86O15,yes,reported,52.835,14,3118,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,yes
+17,Table S1,lipid,DGDG 34:3,[M+Na]+,C49H86O15,yes,typical,50.0,14,2946,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,yes
+18,Table S1,lipid,DGDG 34:4,[M+Na]+,C49H84O15,yes,reported,37.845,9,2478,0,,yes
+18,Table S1,lipid,DGDG 34:4,[M+Na]+,C49H84O15,yes,typical,50.0,14,3263,2,Fatty Acyls;Glycerophospholipids,yes
+19,Table S1,lipid,TAG 56:7,[M+Na]+,C59H100O6,NO,reported,71.894,20,3225,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,yes
+19,Table S1,lipid,TAG 56:7,[M+Na]+,C59H100O6,NO,typical,50.0,15,2203,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,no
+20,Table S1,lipid,TAG 56:8,[M+Na]+,C59H98O6,yes,reported,21.901,3,869,2,Glycerolipids;Glycerophospholipids,yes
+20,Table S1,lipid,TAG 56:8,[M+Na]+,C59H98O6,yes,typical,50.0,5,2064,2,Glycerolipids;Glycerophospholipids,yes
+21,Table S1,lipid,TAG 54:2,[M+K]+,C57H106O6,yes,reported,29.902,5,1192,2,Glycerolipids;Glycerophospholipids,yes
+21,Table S1,lipid,TAG 54:2,[M+K]+,C57H106O6,yes,typical,50.0,5,2064,2,Glycerolipids;Glycerophospholipids,yes
+22,Table S1,lipid,TAG 56:9,[M+Na]+,C59H96O6,yes,reported,38.914,5,1533,2,Glycerolipids;Sterol Lipids,yes
+22,Table S1,lipid,TAG 56:9,[M+Na]+,C59H96O6,yes,typical,50.0,6,2007,3,Glycerolipids;Glycerophospholipids;Sterol Lipids,yes
+23,Table S1,lipid,TAG 54:3,[M+K]+,C57H104O6,yes,reported,12.913,1,494,1,Glycerolipids,yes
+23,Table S1,lipid,TAG 54:3,[M+K]+,C57H104O6,yes,typical,50.0,6,2007,3,Glycerolipids;Glycerophospholipids;Sterol Lipids,yes
+24,Table S1,lipid,TAG 56:10,[M+Na]+,C59H94O6,yes,reported,53.927,15,2625,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+24,Table S1,lipid,TAG 56:10,[M+Na]+,C59H94O6,yes,typical,50.0,13,2430,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+25,Table S1,lipid,TAG 54:4,[M+K]+,C57H102O6,yes,reported,93.933,27,4635,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+25,Table S1,lipid,TAG 54:4,[M+K]+,C57H102O6,yes,typical,50.0,13,2430,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,no
+26,Table S1,lipid,TAG 56:11,[M+Na]+,C59H92O6,yes,reported,47.939,15,2440,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+26,Table S1,lipid,TAG 56:11,[M+Na]+,C59H92O6,yes,typical,50.0,17,2544,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+27,Table S1,lipid,TAG 54:5,[M+K]+,C57H100O6,yes,reported,87.944,32,4436,6,Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+27,Table S1,lipid,TAG 54:5,[M+K]+,C57H100O6,yes,typical,50.0,17,2544,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,no
+28,Table S1,lipid,TAG 56:12,[M+Na]+,C59H90O6,NO,reported,41.95,17,2185,5,Fatty Acyls;Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+28,Table S1,lipid,TAG 56:12,[M+Na]+,C59H90O6,NO,typical,50.0,21,2606,5,Fatty Acyls;Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+29,Table S1,lipid,TAG 56:13,[M+Na]+,C59H88O6,yes,reported,46.963,23,2578,3,Glycerolipids;Glycerophospholipids;Prenol Lipids,yes
+29,Table S1,lipid,TAG 56:13,[M+Na]+,C59H88O6,yes,typical,50.0,24,2743,3,Glycerolipids;Glycerophospholipids;Prenol Lipids,yes
+30,Table S1,lipid,TAG 56:14,[M+Na]+,C59H86O6,yes,reported,18.973,6,969,1,Glycerophospholipids,yes
+30,Table S1,lipid,TAG 56:14,[M+Na]+,C59H86O6,yes,typical,50.0,16,2589,3,Glycerolipids;Glycerophospholipids;Saccharolipids,yes
+31,Table S1,lipid,TAG 54:1,[M+Na]+,C57H108O6,yes,reported,208.026,84,12072,5,Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids;Sphingolipids,yes
+31,Table S1,lipid,TAG 54:1,[M+Na]+,C57H108O6,yes,typical,50.0,12,2567,2,Glycerolipids;Glycerophospholipids,no
+32,Table S1,lipid,TAG 54:2,[M+Na]+,C57H106O6,yes,reported,191.031,94,10684,7,Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids;Saccharolipids;Sphingolipids;Sterol Lipids,yes
+32,Table S1,lipid,TAG 54:2,[M+Na]+,C57H106O6,yes,typical,50.0,16,2567,3,Glycerolipids;Glycerophospholipids;Prenol Lipids,no
+33,Table S1,lipid,TAG 54:3,[M+Na]+,C57H104O6,yes,reported,25.556,2,1325,1,Glycerolipids,yes
+33,Table S1,lipid,TAG 54:3,[M+Na]+,C57H104O6,yes,typical,50.0,2,2708,1,Glycerolipids,yes
+34,Table S1,lipid,TAG 54:4,[M+Na]+,C57H102O6,yes,reported,83.562,19,3249,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+34,Table S1,lipid,TAG 54:4,[M+Na]+,C57H102O6,yes,typical,50.0,11,1836,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,no
+35,Table S1,lipid,TAG 54:5,[M+Na]+,C57H100O6,yes,reported,85.563,26,3494,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+35,Table S1,lipid,TAG 54:5,[M+Na]+,C57H100O6,yes,typical,50.0,14,2010,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,no
+36,Table S1,lipid,TAG 54:6,[M+Na]+,C57H98O6,yes,reported,72.561,23,2978,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+36,Table S1,lipid,TAG 54:6,[M+Na]+,C57H98O6,yes,typical,50.0,18,2044,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,no
+37,Table S1,lipid,TAG 54:7,[M+Na]+,C57H96O6,yes,reported,29.556,5,917,2,Glycerolipids;Glycerophospholipids,yes
+37,Table S1,lipid,TAG 54:7,[M+Na]+,C57H96O6,yes,typical,50.0,6,1636,3,Glycerolipids;Glycerophospholipids;Sterol Lipids,yes
+38,Table S1,lipid,TAG 54:8,[M+Na]+,C57H94O6,yes,reported,46.558,8,1524,4,Fatty Acyls;Glycerolipids;Glycerophospholipids;Sterol Lipids,yes
+38,Table S1,lipid,TAG 54:8,[M+Na]+,C57H94O6,yes,typical,50.0,8,1654,4,Fatty Acyls;Glycerolipids;Glycerophospholipids;Sterol Lipids,yes
+39,Table S1,lipid,TAG 52:2,[M+K]+,C55H102O6,yes,reported,5.556,1,174,1,Glycerolipids,yes
+39,Table S1,lipid,TAG 52:2,[M+K]+,C55H102O6,yes,typical,50.0,8,1654,4,Fatty Acyls;Glycerolipids;Glycerophospholipids;Sterol Lipids,yes
+40,Table S1,lipid,TAG 54:9,[M+Na]+,C57H92O6,yes,reported,28.557,6,889,3,Glycerolipids;Glycerophospholipids;Sterol Lipids,yes
+40,Table S1,lipid,TAG 54:9,[M+Na]+,C57H92O6,yes,typical,50.0,10,1599,4,Glycerolipids;Glycerophospholipids;Sphingolipids;Sterol Lipids,yes
+41,Table S1,lipid,TAG 52:3,[M+K]+,C55H100O6,yes,reported,12.556,2,394,2,Glycerolipids;Glycerophospholipids,yes
+41,Table S1,lipid,TAG 52:3,[M+K]+,C55H100O6,yes,typical,50.0,10,1599,4,Glycerolipids;Glycerophospholipids;Sphingolipids;Sterol Lipids,yes
+42,Table S1,lipid,TAG 54:10,[M+Na]+,C57H90O6,yes,reported,71.561,27,3696,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Saccharolipids,yes
+42,Table S1,lipid,TAG 54:10,[M+Na]+,C57H90O6,yes,typical,50.0,15,2600,3,Glycerophospholipids;Prenol Lipids;Saccharolipids,no
+43,Table S1,lipid,TAG 52:4,[M+K]+,C55H98O6,yes,reported,112.568,57,5767,6,Glycerolipids;Glycerophospholipids;Prenol Lipids;Saccharolipids;Sphingolipids;Sterol Lipids,yes
+43,Table S1,lipid,TAG 52:4,[M+K]+,C55H98O6,yes,typical,50.0,15,2600,3,Glycerophospholipids;Prenol Lipids;Saccharolipids,no
+44,Table S1,lipid,TAG 54:11,[M+Na]+,C57H88O6,yes,reported,31.557,19,1475,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+44,Table S1,lipid,TAG 54:11,[M+Na]+,C57H88O6,yes,typical,50.0,24,2323,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+45,Table S1,lipid,TAG 52:5,[M+K]+,C55H96O6,yes,reported,71.561,32,3306,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+45,Table S1,lipid,TAG 52:5,[M+K]+,C55H96O6,yes,typical,50.0,24,2323,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,no
+46,Table S1,lipid,TAG 54:12,[M+Na]+,C57H86O6,yes,reported,38.558,20,1947,6,Fatty Acyls;Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+46,Table S1,lipid,TAG 54:12,[M+Na]+,C57H86O6,yes,typical,50.0,24,2530,6,Fatty Acyls;Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+47,Table S1,lipid,TAG 52:1,[M+Na]+,C55H104O6,yes,reported,94.565,24,3098,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+47,Table S1,lipid,TAG 52:1,[M+Na]+,C55H104O6,yes,typical,50.0,10,1540,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,no
+48,Table S1,lipid,TAG 52:9,[M+K]+,C55H88O6,yes,reported,77.563,16,2472,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+48,Table S1,lipid,TAG 52:9,[M+K]+,C55H88O6,yes,typical,50.0,10,1540,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,no
+49,Table S1,lipid,TAG 52:2,[M+Na]+,C55H102O6,NO,reported,20.557,2,725,1,Glycerolipids,yes
+49,Table S1,lipid,TAG 52:2,[M+Na]+,C55H102O6,NO,typical,50.0,2,1892,1,Glycerolipids,yes
+50,Table S1,lipid,TAG 52:10,[M+K]+,C55H86O6,NO,reported,192.594,29,11964,6,Fatty Acyls;Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+50,Table S1,lipid,TAG 52:10,[M+K]+,C55H86O6,NO,typical,50.0,2,1892,1,Glycerolipids,no
+51,Table S1,lipid,TAG 52:3,[M+Na]+,C55H100O6,yes,reported,161.583,88,7715,7,Fatty Acyls;Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+51,Table S1,lipid,TAG 52:3,[M+Na]+,C55H100O6,yes,typical,50.0,26,2352,4,Fatty Acyls;Glycerolipids;Glycerophospholipids;Sphingolipids,no
+52,Table S1,lipid,TAG 52:4,[M+Na]+,C55H98O6,yes,reported,74.562,18,2490,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+52,Table S1,lipid,TAG 52:4,[M+Na]+,C55H98O6,yes,typical,50.0,14,1607,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,no
+53,Table S1,lipid,TAG 52:5,[M+Na]+,C55H96O6,yes,reported,76.563,28,2785,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Saccharolipids;Sterol Lipids,yes
+53,Table S1,lipid,TAG 52:5,[M+Na]+,C55H96O6,yes,typical,50.0,20,1806,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Saccharolipids;Sterol Lipids,no
+54,Table S1,lipid,TAG 52:6,[M+Na]+,C55H94O6,yes,reported,60.561,19,2210,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+54,Table S1,lipid,TAG 52:6,[M+Na]+,C55H94O6,yes,typical,50.0,15,1826,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,no
+55,Table S1,lipid,TAG 52:7,[M+Na]+,C55H92O6,yes,reported,34.559,13,1194,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,yes
+55,Table S1,lipid,TAG 52:7,[M+Na]+,C55H92O6,yes,typical,50.0,18,1719,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Saccharolipids;Sphingolipids,yes
+56,Table S1,lipid,TAG 52:8,[M+Na]+,C55H90O6,yes,reported,33.559,16,1209,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,yes
+56,Table S1,lipid,TAG 52:8,[M+Na]+,C55H90O6,yes,typical,50.0,21,1788,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,yes
+57,Table S1,lipid,TAG 50:2,[M+K]+,C53H98O6,yes,reported,75.563,30,2744,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,yes
+57,Table S1,lipid,TAG 50:2,[M+K]+,C53H98O6,yes,typical,50.0,21,1788,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids,no
+58,Table S1,lipid,TAG 52:9,[M+Na]+,C55H88O6,yes,reported,34.559,18,1297,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+58,Table S1,lipid,TAG 52:9,[M+Na]+,C55H88O6,yes,typical,50.0,25,1894,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Saccharolipids;Sterol Lipids,yes
+59,Table S1,lipid,TAG 50:3,[M+K]+,C53H96O6,yes,reported,76.563,32,2965,6,Glycerolipids;Glycerophospholipids;Prenol Lipids;Saccharolipids;Sphingolipids;Sterol Lipids,yes
+59,Table S1,lipid,TAG 50:3,[M+K]+,C53H96O6,yes,typical,50.0,25,1894,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Saccharolipids;Sterol Lipids,no
+60,Table S1,lipid,TAG 52:10,[M+Na]+,C55H86O6,yes,reported,59.561,36,2800,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+60,Table S1,lipid,TAG 52:10,[M+Na]+,C55H86O6,yes,typical,50.0,28,2359,3,Glycerolipids;Glycerophospholipids;Prenol Lipids,no
+61,Table S1,lipid,TAG 50:4,[M+K]+,C53H94O6,yes,reported,101.568,63,4751,6,Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+61,Table S1,lipid,TAG 50:4,[M+K]+,C53H94O6,yes,typical,50.0,28,2359,3,Glycerolipids;Glycerophospholipids;Prenol Lipids,no
+62,Table S1,lipid,TAG 52:11,[M+Na]+,C55H84O6,yes,reported,82.565,64,4468,6,Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+62,Table S1,lipid,TAG 52:11,[M+Na]+,C55H84O6,yes,typical,50.0,40,2727,4,Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids,no
+63,Table S1,lipid,TAG 50:5,[M+K]+,C53H92O6,yes,reported,124.573,88,6725,6,Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+63,Table S1,lipid,TAG 50:5,[M+K]+,C53H92O6,yes,typical,50.0,40,2727,4,Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids,no
+64,Table S1,lipid,TAG 50:1,[M+Na]+,C53H100O6,yes,reported,73.564,23,1891,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+64,Table S1,lipid,TAG 50:1,[M+Na]+,C53H100O6,yes,typical,50.0,15,1251,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,no
+65,Table S1,lipid,TAG 50:2,[M+Na]+,C53H98O6,yes,reported,75.564,25,2088,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+65,Table S1,lipid,TAG 50:2,[M+Na]+,C53H98O6,yes,typical,50.0,15,1360,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,no
+66,Table S1,lipid,TAG 50:11,[M+Na]+,C53H80O6,yes,reported,248.621,179,20614,7,Fatty Acyls;Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+66,Table S1,lipid,TAG 50:11,[M+Na]+,C53H80O6,yes,typical,50.0,54,4192,2,Glycerophospholipids;Sterol Lipids,no
+67,Table S1,lipid,TAG 48:2,[M+Na]+,C51H94O6,yes,reported,607.929,230,51060,7,Fatty Acyls;Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+67,Table S1,lipid,TAG 48:2,[M+Na]+,C51H94O6,yes,typical,50.0,17,5985,1,Polyketides,no
+68,Table S1,lipid,MGDG 38:10,[M+Na]+,C47H70O10,yes,reported,47.618,34,2158,3,Glycerolipids;Glycerophospholipids;Polyketides,yes
+68,Table S1,lipid,MGDG 38:10,[M+Na]+,C47H70O10,yes,typical,50.0,34,2262,3,Glycerolipids;Glycerophospholipids;Polyketides,yes
+69,Table S1,lipid,MGDG 36:6,[M+K]+,C45H74O10,yes,reported,17.646,17,854,3,Glycerolipids;Glycerophospholipids;Prenol Lipids,yes
+69,Table S1,lipid,MGDG 36:6,[M+K]+,C45H74O10,yes,typical,50.0,43,2411,6,Fatty Acyls;Glycerolipids;Glycerophospholipids;Prenol Lipids;Saccharolipids;Sphingolipids,yes
+70,Table S1,lipid,MGDG 36:7,[M+K]+,C45H72O10,yes,reported,11.662,10,629,2,Glycerolipids;Glycerophospholipids,yes
+70,Table S1,lipid,MGDG 36:7,[M+K]+,C45H72O10,yes,typical,50.0,39,2660,4,Fatty Acyls;Glycerolipids;Glycerophospholipids;Prenol Lipids,yes
+71,Table S1,lipid,MGDG 36:8,[M+K]+,C45H70O10,yes,reported,315.774,152,33907,6,Fatty Acyls;Glycerolipids;Glycerophospholipids;Polyketides;Saccharolipids;Sterol Lipids,yes
+71,Table S1,lipid,MGDG 36:8,[M+K]+,C45H70O10,yes,typical,50.0,27,5493,1,Polyketides,no
+72,Table S1,lipid,MGDG 36:9,[M+K]+,C45H68O10,yes,reported,457.899,145,43984,7,Fatty Acyls;Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+72,Table S1,lipid,MGDG 36:9,[M+K]+,C45H68O10,yes,typical,50.0,6,6678,1,Polyketides,no
+73,Table S1,lipid,MGDG 36:7,[M+Na]+,C45H72O10,yes,reported,59.788,63,3134,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+73,Table S1,lipid,MGDG 36:7,[M+Na]+,C45H72O10,yes,typical,50.0,53,2628,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,no
+74,Table S1,lipid,MGDG 36:8,[M+Na]+,C45H70O10,yes,reported,39.803,41,2049,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+74,Table S1,lipid,MGDG 36:8,[M+Na]+,C45H70O10,yes,typical,50.0,50,2568,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+75,Table S1,lipid,MGDG 36:9,[M+Na]+,C45H68O10,NO,reported,44.819,45,2412,3,Glycerolipids;Glycerophospholipids;Sterol Lipids,yes
+75,Table S1,lipid,MGDG 36:9,[M+Na]+,C45H68O10,NO,typical,50.0,47,2687,3,Glycerolipids;Glycerophospholipids;Sterol Lipids,yes
+76,Table S1,lipid,MGDG 36:10,[M+Na]+,C45H66O10,yes,reported,51.835,52,2257,3,Fatty Acyls;Glycerolipids;Glycerophospholipids,yes
+76,Table S1,lipid,MGDG 36:10,[M+Na]+,C45H66O10,yes,typical,50.0,50,2172,3,Fatty Acyls;Glycerolipids;Glycerophospholipids,yes
+77,Table S1,lipid,MGDG 36:11,[M+Na]+,C45H64O10,yes,reported,45.851,40,2121,5,Fatty Acyls;Glycerophospholipids;Polyketides;Prenol Lipids;Sterol Lipids,yes
+77,Table S1,lipid,MGDG 36:11,[M+Na]+,C45H64O10,yes,typical,50.0,42,2317,5,Fatty Acyls;Glycerophospholipids;Polyketides;Prenol Lipids;Sterol Lipids,yes
+78,Table S1,lipid,MGDG 34:6,[M+K]+,C43H70O10,yes,reported,32.867,32,1765,4,Fatty Acyls;Glycerolipids;Glycerophospholipids;Prenol Lipids,yes
+78,Table S1,lipid,MGDG 34:6,[M+K]+,C43H70O10,yes,typical,50.0,43,2675,5,Fatty Acyls;Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+79,Table S1,lipid,MGDG 34:7,[M+K]+,C43H68O10,yes,reported,26.882,29,1326,4,Fatty Acyls;Glycerolipids;Glycerophospholipids;Prenol Lipids,yes
+79,Table S1,lipid,MGDG 34:7,[M+K]+,C43H68O10,yes,typical,50.0,51,2439,4,Fatty Acyls;Glycerolipids;Glycerophospholipids;Prenol Lipids,yes
+80,Table S1,lipid,MGDG 34:5,[M+Na]+,C43H72O10,yes,reported,60.984,67,2692,5,Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids;Sterol Lipids,yes
+80,Table S1,lipid,MGDG 34:5,[M+Na]+,C43H72O10,yes,typical,50.0,55,2202,4,Glycerophospholipids;Polyketides;Prenol Lipids;Sterol Lipids,no
+81,Table S1,lipid,MGDG 34:6,[M+Na]+,C43H70O10,yes,reported,67.002,67,3262,4,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sterol Lipids,yes
+81,Table S1,lipid,MGDG 34:6,[M+Na]+,C43H70O10,yes,typical,50.0,50,2451,3,Glycerophospholipids;Prenol Lipids;Sterol Lipids,no
+82,Table S1,lipid,MGDG 34:7,[M+Na]+,C43H68O10,yes,reported,73.02,74,3796,3,Glycerolipids;Glycerophospholipids;Prenol Lipids,yes
+82,Table S1,lipid,MGDG 34:7,[M+Na]+,C43H68O10,yes,typical,50.0,49,2617,2,Glycerophospholipids;Prenol Lipids,no
+83,Table S1,lipid,MGDG 32:7,[M+Na]+,C41H64O10,yes,reported,89.268,69,2532,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+83,Table S1,lipid,MGDG 32:7,[M+Na]+,C41H64O10,yes,typical,50.0,37,1381,5,Glycerolipids;Glycerophospholipids;Prenol Lipids;Sphingolipids;Sterol Lipids,no
+84,Table S1,lipid,MGDG 30:1,[M+Na]+,C39H72O10,yes,reported,479.637,232,37359,7,Fatty Acyls;Glycerolipids;Glycerophospholipids;Polyketides;Prenol Lipids;Sphingolipids;Sterol Lipids,yes
+84,Table S1,lipid,MGDG 30:1,[M+Na]+,C39H72O10,yes,typical,50.0,20,4433,1,Polyketides,no

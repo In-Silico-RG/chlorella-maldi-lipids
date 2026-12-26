@@ -1,0 +1,5 @@
+01d — Shanta et al. 2020 (Anal Chem), Table S1, C. reinhardtii, MALDI-TOF positive ions
+  assigned lipid rows 81 (DGDG 30, MGDG 5, TAG 35, DGTS 11, DAG 0); with a measured m/z 81; sharing a peak with another assignment 18
+  theoretical m/z consistent with the generated formula (±0.015 Da): 80
+  |measured − formula| ppm: median 58, > 50 ppm 42, > 100 ppm 33
+    check: DGTS 34:4 [M-CO2+H]+ measured '690.64' theoretical '690.6' formula 688.5875

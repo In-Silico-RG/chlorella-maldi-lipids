@@ -1,0 +1,15 @@
+01e — Li et al. 2022 (Chem Res Toxicol), Table S1, Selenastrum capricornutum, MALDI-TOF positive ions
+  assigned lipid rows 84 (DGDG 18, MGDG 17, TAG 49, DGTS 0, DAG 0, SQDG 0); sharing a peak 28
+  theoretical m/z consistent with the generated formula (±0.015 Da): 73
+  |measured − formula| ppm: median 47, > 50 ppm 38, > 100 ppm 12
+    check: DGDG 38:8 [M+Na]+ theoretical 983.61 vs formula 983.5702
+    check: DGDG 38:9 [M+Na]+ theoretical 981.59 vs formula 981.5546
+    check: DGDG 36:6 [M+Na]+ theoretical 959.61 vs formula 959.5702
+    check: DGDG 36:8 [M+Na]+ theoretical 955.58 vs formula 955.5389
+    check: DGDG 36:9 [M+Na]+ theoretical 953.56 vs formula 953.5233
+    check: DGDG 36:10 [M+Na]+ theoretical 951.54 vs formula 951.5076
+    check: TAG 56:7 [M+Na]+ theoretical 927.7 vs formula 927.7412
+    check: TAG 56:12 [M+Na]+ theoretical 917.7 vs formula 917.6630
+    check: TAG 52:2 [M+Na]+ theoretical 881.61 vs formula 881.7569
+    check: TAG 52:10 [M+K]+ theoretical 881.76 vs formula 881.6056
+    check: MGDG 36:9 [M+Na]+ theoretical 791.41 vs formula 791.4705

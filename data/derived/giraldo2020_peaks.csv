@@ -1,0 +1,18 @@
+peak,table,compound,printed_name,ion,mz_measured,mz_theoretical,mz_from_formula,ppm_recomputed,abs_ppm,formula_printed,formula,formula_corrected,kind,name_category,consistent,fractions,material
+1,Table 1,TAG 50:1,"[POP (16:0, 18:1, 16:0)+Na+]",[M+Na]+,855.745,855.741,855.7412,+4.7,4.7,C53H100O6,C53H100O6,,lipid,Glycerolipids,yes,"FL, F1, F2",cocoa
+2,Table 1,TAG 52:1,"[POS (16:0, 18:1, 18:0)+Na+]",[M+Na]+,883.777,883.772,883.7725,+5.7,5.7,C55H104O6,C55H104O6,,lipid,Glycerolipids,yes,"FL, F1, F2",cocoa
+3,Table 1,TAG 54:1,"[SOS (18:0, 18:1, 18:0)+Na+]",[M+Na]+,911.808,911.803,911.8038,+5.5,5.5,C57H108O6,C57H108O6,,lipid,Glycerolipids,yes,"FL, F1, F2",cocoa
+4,Table 1,TAG 52:3,"[OPL (18:1, 16:0, 18:2)+Na+]",[M+Na]+,879.743,879.741,879.7412,+2.3,2.3,C55H100O6,C55H100O6,,lipid,Glycerolipids,yes,AG,sunflower oil
+5,Table 1,TAG 54:5,"[OLL (18:1, 18:2, 18:2)+Na+]",[M+Na]+,903.746,903.741,903.7412,+5.5,5.5,C57H100O6,C57H100O6,,lipid,Glycerolipids,yes,AG,sunflower oil
+6,Table 1,TAG 54:4,"[OOL (18:1, 18:1, 18:2)+Na+]",[M+Na]+,905.758,905.756,905.7569,+2.2,2.2,C57H102O6,C57H102O6,,lipid,Glycerolipids,yes,AG,sunflower oil
+7,Table 1,TAG 54:3,"[OOO (18:1, 18:1, 18:1)+Na+]",[M+Na]+,907.774,907.772,907.7725,+2.2,2.2,C57H104O6,C57H104O6,,lipid,Glycerolipids,yes,AG,sunflower oil
+8,Table 2,LPC 16:0,[LPC (16:0)+H+],[M+H]+,496.331,496.339,496.3398,-16.1,16.1,C24H50NO7P,C24H50NO7P,,lipid,Glycerophospholipids,yes,"F3, LS, LG",cocoa
+9,Table 2,LPC 18:1,[LPC (18:1)+H+],[M+H]+,522.350,522.355,522.3554,-9.6,9.6,C26H52NO7P,C26H52NO7P,,lipid,Glycerophospholipids,yes,"F3, LS, LG",cocoa
+10,Table 2,"PC 18:2,16:0","[PC (18:2, 16:0)+H+]",[M+H]+,758.565,758.569,758.5694,-5.3,5.3,C42H80NO8P,C42H80NO8P,,lipid,Glycerophospholipids,yes,"F3, LS, LG, PC",cocoa
+11,Table 2,"PC 18:1,16:0","[PC (18:1, 16:0)+H+]",[M+H]+,760.580,760.585,760.5851,-6.6,6.6,C42H82NO8P,C42H82NO8P,,lipid,Glycerophospholipids,yes,"F3, LS, LG, PC",cocoa
+12,Table 2,"PC 18:2,16:0","[PC (18:2, 16:0)+Na+]",[M+Na]+,780.561,780.551,780.5514,+12.8,12.8,C42H80NO8P,C42H80NO8P,,lipid,Glycerophospholipids,yes,"F3, LS, LG, PC",cocoa
+13,Table 2,"PC 18:1,16:0","[PC (18:1, 16:0)+Na+]",[M+Na]+,782.560,782.567,782.5670,-8.9,8.9,C42H82NO8P,C42H82NO8P,,lipid,Glycerophospholipids,yes,"F3, LS, LG, PC",cocoa
+14,Table 2,"PC 18:0,18:0","[PC (18:0, 18:0)+Na+]",[M+Na]+,784.582,784.582,812.6140,+0.0,5.2,C44H88NO8P,C42H84NO8P,C42H84NO8P,lipid,Glycerophospholipids,NO,"F3, LS, LG, PC",cocoa
+15,Table 2,"PC 18:1,18:0","[PC (18:1, 18:0)+H+]",[M+H]+,788.619,788.616,788.6164,+3.8,3.8,C44H86NO8P,C44H86NO8P,,lipid,Glycerophospholipids,yes,"F3, LS, LG, PC",cocoa
+16,Table 2,"PC 18:0,18:2","[PC (18:0, 18:2)+H+]",[M+H]+,786.608,786.600,786.6007,+10.2,10.2,C44H84NO8P,C44H84NO8P,,lipid,Glycerophospholipids,yes,"F3, LS, LG, PC",cocoa
+17,Table 2,"PC 18:1,18:0","[PC (18:1, 18:0)+Na+]",[M+Na]+,810.591,810.598,810.5983,-8.6,8.6,C44H86NO8P,C44H86NO8P,,lipid,Glycerophospholipids,yes,"F3, LS, LG, PC",cocoa

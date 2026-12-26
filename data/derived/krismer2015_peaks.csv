@@ -1,0 +1,23 @@
+peak,table,compound,ion,mz_measured,abs_ppm,formula_printed,formula,kind,name_category,ppm_recomputed,consistent,formula_corrected
+1,Table S2,MGDG (34:7),[M+Na]+,767.47026,0.3,C43H68O10,C43H68O10,lipid,Glycerolipids,-0.27,yes,
+2,Table S2,MGDG (34:7),[M+K]+,783.44431,0.1,C43H68O10,C43H68O10,lipid,Glycerolipids,-0.12,yes,
+3,Table S2,DGDG(34:6),[M+Na]+,931.53888,0.1,C49H80O15,C49H80O15,lipid,Glycerolipids,-0.07,yes,
+4,Table S2,DGDG(34:5),[M+Na]+,933.55462,0.0,C49H82O15,C49H82O15,lipid,Glycerolipids,+0.03,yes,
+5,Table S2,DGDG(34:3),[M+Na]+,937.58611,0.2,C49H86O15,C49H86O15,lipid,Glycerolipids,+0.23,yes,
+6,Table S2,DGDG(34:2),[M+Na]+,939.60178,0.2,C49H88O15,C49H88O15,lipid,Glycerolipids,+0.25,yes,
+7,Table S2,DGTS (32:4),[M+H]+,704.54577,0.3,C42H73NO7,C42H73NO7,lipid,Glycerolipids,-0.30,yes,
+8,Table S2,DGTS (32:3),[M+H]+,706.56126,0.5,C42H75NO7,C42H75NO7,lipid,Glycerolipids,-0.52,yes,
+9,Table S2,DGTS (32:2),[M+H]+,708.57761,0.5,C42H77NO7,C42H77NO7,lipid,Glycerolipids,+0.47,yes,
+10,Table S2,DGTS (32:1),[M+H]+,710.59311,0.3,C42H79NO7,C42H79NO7,lipid,Glycerolipids,+0.25,yes,
+11,Table S2,DGTS (34:5),[M+H]+,730.56125,0.5,C44H75NO7,C44H75NO7,lipid,Glycerolipids,-0.52,yes,
+12,Table S2,DGTS (34:4),[M+H]+,732.57698,0.4,C44H77NO7,C44H77NO7,lipid,Glycerolipids,-0.41,yes,
+13,Table S2,DGTS (34:3),[M+H]+,734.59267,0.4,C44H79NO7,C44H79NO7,lipid,Glycerolipids,-0.35,yes,
+14,Table S2,DGTS (34:2),[M+H]+,736.60863,0.1,C44H81NO7,C44H81NO7,lipid,Glycerolipids,+0.07,yes,
+15,Table S2,DGTS (36:5),[M+H]+,758.59257,0.5,C46H79NO7,C46H79NO7,lipid,Glycerolipids,-0.47,yes,
+16,Table S2,DGTS (36:4),[M+H]+,760.60822,0.5,C46H81NO7,C46H81NO7,lipid,Glycerolipids,-0.47,yes,
+17,Table S2,DGTS (36:3),[M+H]+,762.62399,0.3,C46H81NO7,C46H83NO7,lipid,Glycerolipids,-0.32,yes,yes
+18,Table S2,Chlorophyll a (-Mg2++3H+),[M+H]+,871.57313,0.1,C55H74N4O5,C55H74N4O5,pigment/other,,-0.08,yes,
+19,Table S2,Chlorophyll b (-Mg2++3H+),[M+H]+,885.55288,0.5,C55H72N4O6,C55H72N4O6,pigment/other,,+0.47,yes,
+20,Table S2,Carotenoid (Canthaxanthin),[M+H]+,565.40431,0.5,C10H52O2,C40H52O2,pigment/other,,+0.54,yes,yes
+21,Table S2,Carotenoid (Fritschellaxanthin),[M+H]+,583.41505,0.8,C40H54O3,C40H54O3,pigment/other,,+0.82,yes,
+22,Table S2,Carotenoid (Violaxanthin/Neoxanthin),[M+H]+,601.42546,0.5,C40H56O4,C40H56O4,pigment/other,,+0.54,yes,

@@ -1,0 +1,43 @@
+04 — CLASSIFIER ON CANDIDATE FORMULAS · 356,562 distinct formulas, 648,091 candidate rows
+
+Thesis lipid peaks: 84; printed formula valid and found: 84
+  printed formula called lipid by the classifier: 84 of 84; lipid-like by the distance check: 84
+  predicted category = category of the named compound: 80; only within the 95 % set: 0; disagrees: 4
+    #66 TAG 50:11 (Glycerolipids) -> Prenol Lipids [set Prenol Lipids], p_lipid 0.88
+    #68 MGDG 38:10 (Glycerolipids) -> Fatty Acyls [set Fatty Acyls|Prenol Lipids], p_lipid 0.78
+    #77 MGDG 36:11 (Glycerolipids) -> Prenol Lipids [set Prenol Lipids], p_lipid 0.55
+    #83 MGDG 32:7 (Glycerolipids) -> Sterol Lipids [set Sterol Lipids|Prenol Lipids], p_lipid 0.68
+
+  window reported: lipid peaks, candidates called lipid and lipid-like (median) 74 of 2668; peaks with candidates in more than one category: 84 of 84
+
+  window typical: lipid peaks, candidates called lipid and lipid-like (median) 76 of 2480; peaks with candidates in more than one category: 81 of 84
+
+  galactolipid / betaine alternatives (typical window), classifier view:
+    #2 DGDG 38:9 [M+Na]+: C52H94O15 [M+Na]+ p_lipid=0.94 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #3 DGDG 36:4 [M+K]+: C51H88O15 [M+K]+ p_lipid=0.89 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #5 DGDG 36:6 [M+K]+: C51H84O15 [M+K]+ p_lipid=0.92 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #6 DGDG 36:7 [M+K]+: C51H82O16 [M+Na]+ p_lipid=0.82 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #7 DGDG 36:6 [M+Na]+: C51H84O15 [M+Na]+ p_lipid=0.92 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #9 DGDG 36:8 [M+Na]+: C51H80O15 [M+Na]+ p_lipid=0.93 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #10 DGDG 36:9 [M+Na]+: C51H78O15 [M+Na]+ p_lipid=0.90 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C49H86O15 [M+K]+ p_lipid=0.89 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #11 DGDG 36:10 [M+Na]+: C51H82O16 [M+H]+ p_lipid=0.82 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #17 DGDG 34:3 [M+Na]+: C51H84O15 [M+H]+ p_lipid=0.92 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C49H86O15 [M+Na]+ p_lipid=0.89 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #29 TAG 56:13 [M+Na]+: C49H86O15 [M+H]+ p_lipid=0.89 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #30 TAG 56:14 [M+Na]+: C47H86O15 [M+Na]+ p_lipid=0.97 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #44 TAG 54:11 [M+Na]+: C47H86O15 [M+H]+ p_lipid=0.97 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #45 TAG 52:5 [M+K]+: C47H86O15 [M+H]+ p_lipid=0.97 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #46 TAG 54:12 [M+Na]+: C47H84O15 [M+H]+ p_lipid=0.92 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #60 TAG 52:10 [M+Na]+: C45H84O15 [M+H]+ p_lipid=0.93 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #61 TAG 50:4 [M+K]+: C45H84O15 [M+H]+ p_lipid=0.93 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #62 TAG 52:11 [M+Na]+: C45H82O15 [M+H]+ p_lipid=0.94 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C43H84O12S [M+K]+ p_lipid=0.97 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #63 TAG 50:5 [M+K]+: C45H82O15 [M+H]+ p_lipid=0.94 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C43H84O12S [M+K]+ p_lipid=0.97 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #68 MGDG 38:10 [M+Na]+: C47H76O11 [M+H]+ p_lipid=0.96 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C41H78O12S [M+Na]+ p_lipid=0.99 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C45H78O10 [M+K]+ p_lipid=0.97 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #69 MGDG 36:6 [M+K]+: C45H74O10 [M+K]+ p_lipid=0.98 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #70 MGDG 36:7 [M+K]+: C45H72O11 [M+Na]+ p_lipid=0.98 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C45H72O10 [M+K]+ p_lipid=0.97 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #73 MGDG 36:7 [M+Na]+: C45H72O9 [M+K]+ p_lipid=0.92 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #74 MGDG 36:8 [M+Na]+: C45H70O10 [M+Na]+ p_lipid=0.93 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C45H70O9 [M+K]+ p_lipid=0.86 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #75 MGDG 36:9 [M+Na]+: C45H68O10 [M+Na]+ p_lipid=0.86 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #76 MGDG 36:10 [M+Na]+: C45H72O11 [M+H]+ p_lipid=0.98 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C39H74O12S [M+Na]+ p_lipid=0.90 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C43H74O11 [M+Na]+ p_lipid=0.95 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C45H66O10 [M+Na]+ p_lipid=0.86 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C43H74O10 [M+K]+ p_lipid=0.97 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #78 MGDG 34:6 [M+K]+: C43H70O10 [M+K]+ p_lipid=0.94 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #79 MGDG 34:7 [M+K]+: C43H68O11 [M+Na]+ p_lipid=0.87 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C43H68O10 [M+K]+ p_lipid=0.94 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05
+    #83 MGDG 32:7 [M+Na]+: C37H70O12S [M+H]+ p_lipid=0.94 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05; C39H72O10 [M+K]+ p_lipid=0.98 LL=yes Glycerolipids/Glycosyldiradylglycerols [GL05

@@ -1,0 +1,7 @@
+03 — CANDIDATE FORMULAS PER PEAK · parent lipid-formula-classification
+library: 68,822 CHNOPS formulas (LIPID MAPS lipids + curated non-lipids); LIPID MAPS formulas with categories: 9,935
+  peaks file shanta2020_peaks.csv; polarity pos; typical window 50 ppm
+  reported lipid          peaks 81  library candidates (median)    39  valid CHNOPS (median)   3512  LIPID MAPS categories (median) 4  printed formula found 80
+  typical  lipid          peaks 81  library candidates (median)    29  valid CHNOPS (median)   2825  LIPID MAPS categories (median) 3  printed formula found 39
+  peaks with a glycosyldiradylglycerols (MGDG, DGDG, SQDG) candidate (typical window): 33 (of which assigned as lipids in the thesis: 33)
+  peaks with a betaine diradylglycerols (DGTS, DGTA) candidate (typical window): 5 (of which assigned as lipids in the thesis: 5)

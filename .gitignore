@@ -1,0 +1,11 @@
+data/sources/
+__pycache__/
+*.pyc
+data/derived/candidates.csv
+data/derived/candidates_classified.csv
+data/derived/bianco2024_candidates.csv
+data/derived/bianco2024_candidates_classified.csv
+data/derived/krismer2015_candidates.csv
+data/derived/shanta2020_candidates.csv
+data/derived/li2022_candidates.csv
+data/derived/before_audit/

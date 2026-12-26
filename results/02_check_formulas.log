@@ -1,0 +1,16 @@
+02 — printed m/z vs m/z computed from the printed formula (|diff| < 0.01 Da = consistent)
+  lipid           40 peaks; inconsistent 5
+  pigment/other   25 peaks; inconsistent 6
+  unnamed          6 peaks; inconsistent 0
+  inconsistent peaks:
+    Tabla 3  β-Caroteno             M+•         printed   444.438  from formula   536.4377  (-91.9997 Da)  C40H56
+    Tabla 3  Violaxantina           [M+H-H2O]+  printed   583.617  from formula   583.4146  (+0.2024 Da)  C40H56O4
+    Tabla 3  TG(18:3/18:3/20:2)     [M+Na]+     printed   925.726  from formula   871.3030  (+54.4230 Da)  C59H44O6
+    Tabla 3  Clorofila a            [M+K]+      printed   931.499  from formula   951.6550  (-20.1560 Da)  C55H92O5N4Mg
+    Tabla 4  Luteína                [M+H-H2O]+  printed   533.428  from formula   551.4247  (-17.9967 Da)  C40H56O2
+    Tabla 4  PS(20:1/22:6)          [M+Na]+     printed   812.542  from formula   884.5412  (-71.9992 Da)  C48H80NO10P
+    Tabla 4  TG(18:3/18:3/20:2)     [M+Na]+     printed   925.761  from formula   925.7256  (+0.0354 Da)  C59H98O6
+    Tabla 5  Feoforbida a           M+•         printed   592.269  from formula   624.2579  (-31.9889 Da)  C35H36N4O7
+    Tabla 5  Cer(42:1;O4)           [M+H]+      printed   682.635  from formula   683.6422  (-1.0072 Da)  C42H84NO5
+    Tabla 5  PS(15:0/20:2)          [M+H]+      printed   774.529  from formula   775.5358  (-1.0068 Da)  C41H77NO10P
+    Tabla 5  Clorofila b            [M+NH4]+    printed   924.349  from formula   924.5484  (-0.1994 Da)  C55H70N4O6Mg

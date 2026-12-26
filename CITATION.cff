@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "chlorella-maldi-lipids: what the molecular formula supports in MALDI lipid annotation of microalgae"
+authors:
+  - family-names: Buelvas
+    given-names: Edwin R.
+    affiliation: "Departamento de Biología y Química, Universidad de Sucre, Sincelejo, Colombia"
+  - family-names: Combariza
+    given-names: Aldo F.
+    affiliation: "Departamento de Biología y Química, Universidad de Sucre, Sincelejo, Colombia; Programa de Doctorado en Ciencias Físicas, SUE Caribe, Colombia"
+license: MIT
+repository-code: "https://github.com/In-Silico-RG/chlorella-maldi-lipids"

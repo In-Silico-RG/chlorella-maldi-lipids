@@ -1,0 +1,11 @@
+04 — CLASSIFIER ON CANDIDATE FORMULAS · 8,872 distinct formulas, 12,167 candidate rows
+
+Thesis lipid peaks: 17; printed formula valid and found: 17
+  printed formula called lipid by the classifier: 17 of 17; lipid-like by the distance check: 17
+  predicted category = category of the named compound: 17; only within the 95 % set: 0; disagrees: 0
+
+  window reported: lipid peaks, candidates called lipid and lipid-like (median) 7 of 148; peaks with candidates in more than one category: 17 of 17
+
+  window typical: lipid peaks, candidates called lipid and lipid-like (median) 22 of 516; peaks with candidates in more than one category: 17 of 17
+
+  galactolipid / betaine alternatives (typical window), classifier view:

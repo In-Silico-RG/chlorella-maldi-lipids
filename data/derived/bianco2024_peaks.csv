@@ -1,0 +1,62 @@
+peak_group,alternative,table,compound,ion,mz_observed,mz_theoretical,ppm_reported,abs_ppm,class,formula,kind,name_category,consistent,mz_from_formula
+1,0,Table S2,[FA 15:1 – H]-,[M-H]-,239.21,239.201,38,38,FA,C15H28O2,lipid,Fatty Acyls,yes,239.2017
+2,0,Table S2,[FA 16:3 – H]-,[M-H]-,249.20,249.186,56,56,FA,C16H26O2,lipid,Fatty Acyls,yes,249.1860
+3,0,Table S2,[FA 16:2 – H]-,[M-H]-,251.21,251.202,32,32,FA,C16H28O2,lipid,Fatty Acyls,yes,251.2017
+4,0,Table S2,[FA 16:1 – H]-,[M-H]-,253.21,253.217,-28,28,FA,C16H30O2,lipid,Fatty Acyls,yes,253.2173
+5,0,Table S2,[FA 16:0 – H]-,[M-H]-,255.24,255.233,27,27,FA,C16H32O2,lipid,Fatty Acyls,yes,255.2330
+6,0,Table S2,[FA 18:3 – H]-,[M-H]-,277.22,277.217,11,11,FA,C18H30O2,lipid,Fatty Acyls,yes,277.2173
+7,0,Table S2,[FA 18:2 – H]-,[M-H]-,279.24,279.233,25,25,FA,C18H32O2,lipid,Fatty Acyls,yes,279.2330
+8,0,Table S2,[FA 18:1 – H]-,[M-H]-,281.25,281.249,4,4,FA,C18H34O2,lipid,Fatty Acyls,yes,281.2486
+9,0,Table S2,[FA 18:0 – H]-,[M-H]-,283.26,283.248,42,42,FA,C18H36O2,lipid,Fatty Acyls,NO,283.2643
+10,0,Table S2,[FA 18:4;1 – H]-,[M-H]-,291.23,291.233,-10,10,FA,C18H28O3,lipid,Fatty Acyls,NO,291.1966
+11,0,Table S2,[FA 18:3;1 – H]-,[M-H]-,293.20,293.212,-41,41,FA,C18H30O3,lipid,Fatty Acyls,yes,293.2122
+12,0,Table S2,[FA 18:2;1 – H]-,[M-H]-,295.25,295.263,-44,44,FA,C18H32O3,lipid,Fatty Acyls,NO,295.2279
+13,0,Table S2,[FA 18:1;1 – H]-,[M-H]-,297.27,297.244,42,42,FA,C18H34O3,lipid,Fatty Acyls,yes,297.2435
+14,0,Table S2,[FA 22:3;1 – H]-,[M-H]-,349.28,349.274,17,17,FA,C22H38O3,lipid,Fatty Acyls,yes,349.2748
+15,0,Table S2,[LPG 16:1 – H]-,[M-H]-,481.26,481.257,6,6,LPG,C22H43O9P,lipid,Glycerophospholipids,yes,481.2572
+16,0,Table S2,[LPG 16:0 – H]-,[M-H]-,483.26,483.273,-27,27,LPG,C22H45O9P,lipid,Glycerophospholipids,yes,483.2728
+17,0,Table S2,[LPG 18:3 – H]-,[M-H]-,505.24,505.257,-34,34,LPG,C24H43O9P,lipid,Glycerophospholipids,yes,505.2572
+18,0,Table S2,[LPG 18:2 – H]-,[M-H]-,507.28,507.273,14,14,LPG,C24H45O9P,lipid,Glycerophospholipids,yes,507.2728
+19,0,Table S2,[SQMG 16:0 – H]-,[M-H]-,555.26,555.284,-43,43,SQMG,C25H48O11S,lipid,Glycerolipids,yes,555.2845
+20,0,Table S2,[Pheo a- phytil]-•,[M-H]-,592.24,592.269,-49,49,,,pigment/other,,,
+21,0,Table S2,[PE 32:1–H]-,[M-H]-,688.49,688.492,-3,3,PE,C37H72NO8P,lipid,Glycerophospholipids,yes,688.4923
+22,0,Table S2,[PE 34:4–H]-,[M-H]-,710.50,710.477,32,32,PE,C39H70NO8P,lipid,Glycerophospholipids,yes,710.4766
+23,0,Table S2,[PE 34:3–H]-,[M-H]-,712.49,712.492,-3,3,PE,C39H72NO8P,lipid,Glycerophospholipids,yes,712.4923
+24,0,Table S2,[PE 34:2–H]-,[M-H]-,714.52,714.508,17,17,PE,C39H74NO8P,lipid,Glycerophospholipids,yes,714.5079
+25,0,Table S2,[PG 32:1 – H]-,[M-H]-,719.50,719.487,18,18,PG,C38H73O10P,lipid,Glycerophospholipids,yes,719.4869
+25,1,Table S2,[PA 38:6 – H]-,[M-H]-,719.50,719.466,47,47,PA,C41H69O8P,lipid,Glycerophospholipids,yes,719.4657
+26,0,Table S2,[PG 32:0 – H]-,[M-H]-,721.53,721.503,37,37,PG,C38H75O10P,lipid,Glycerophospholipids,yes,721.5025
+27,0,Table S2,[PA 40:9 – H]-,[M-H]-,741.47,741.450,27,27,PA,C43H67O8P,lipid,Glycerophospholipids,yes,741.4501
+28,0,Table S2,[PG 34:3 – H]-,[M-H]-,743.50,743.487,17,17,PG,C40H73O10P,lipid,Glycerophospholipids,yes,743.4869
+28,1,Table S2,[PA 40:8 – H]-,[M-H]-,743.50,743.466,46,46,PA,C43H69O8P,lipid,Glycerophospholipids,yes,743.4657
+29,0,Table S2,[PG 34:2 – H]-,[M-H]-,745.54,745.503,50,50,PG,C40H75O10P,lipid,Glycerophospholipids,yes,745.5025
+30,0,Table S2,[PG 34:1 – H]-,[M-H]-,747.55,747.518,43,43,PG,C40H77O10P,lipid,Glycerophospholipids,yes,747.5182
+31,0,Table S2,[SQDG 30:0 – H]-,[M-H]-,765.48,765.483,-4,4,SQDG,C39H74O12S,lipid,Glycerolipids,yes,765.4828
+31,1,Table S2,[PG 36:6 – H]-,[M-H]-,765.48,765.471,-14,14,PG,C42H71O10P,lipid,Glycerophospholipids,yes,765.4712
+32,0,Table S2,[PG 36:5 – H]-,[M-H]-,767.47,767.487,-22,22,PG,C42H73O10P,lipid,Glycerophospholipids,yes,767.4869
+33,0,Table S2,[PG 36:4 – H]-,[M-H]-,769.50,769.503,-4,4,PG,C42H75O10P,lipid,Glycerophospholipids,yes,769.5025
+34,0,Table S2,[SQDG 32:3 – H]-,[M-H]-,787.49,787.467,29,29,SQDG,C41H72O12S,lipid,Glycerolipids,yes,787.4672
+35,0,Table S2,[SQDG 32:2 – H]-,[M-H]-,789.52,789.483,47,47,SQDG,C41H74O12S,lipid,Glycerolipids,yes,789.4828
+36,0,Table S2,[SQDG 32:1 – H]-,[M-H]-,791.52,791.498,28,28,SQDG,C41H76O12S,lipid,Glycerolipids,yes,791.4985
+37,0,Table S2,[PG 38:6 – H]-,[M-H]-,793.54,793.503,47,47,PG,C44H75O10P,lipid,Glycerophospholipids,yes,793.5025
+37,1,Table S2,[SQDG 32:0 – H]-,[M-H]-,793.54,793.514,33,33,SQDG,C41H78O12S,lipid,Glycerolipids,yes,793.5141
+38,0,Table S2,[PG 38:5 – H]-,[M-H]-,795.51,795.518,-10,10,PG,C44H77O10P,lipid,Glycerophospholipids,yes,795.5182
+39,0,Table S2,[PI 32:3 – H]-,[M-H]-,803.53,803.472,72,72,PI,C41H73O13P,lipid,Glycerophospholipids,yes,803.4716
+39,1,Table S2,[PG 38:1 – H]-,[M-H]-,803.53,803.581,-76,76,PG,C44H85O10P,lipid,Glycerophospholipids,yes,803.5808
+40,0,Table S2,[PI 32:2 – H]-,[M-H]-,805.47,805.487,-21,21,PI,C41H75O13P,lipid,Glycerophospholipids,yes,805.4873
+41,0,Table S2,[PI 32:1 – H]-,[M-H]-,807.48,807.503,-28,28,PI,C41H77O13P,lipid,Glycerophospholipids,yes,807.5029
+42,0,Table S2,[SQDG 34:3 – H]-,[M-H]-,815.53,815.498,39,39,SQDG,C43H76O12S,lipid,Glycerolipids,yes,815.4985
+43,0,Table S2,[SQDG 34:2 – H]-,[M-H]-,817.55,817.514,44,44,SQDG,C43H78O12S,lipid,Glycerolipids,yes,817.5141
+44,0,Table S2,[SQDG 34:1 – H]-,[M-H]-,819.56,819.530,37,37,SQDG,C43H80O12S,lipid,Glycerolipids,yes,819.5298
+45,0,Table S2,[SQDG 34:0 – H]-,[M-H]-,821.54,821.545,-6,6,SQDG,C43H82O12S,lipid,Glycerolipids,yes,821.5454
+46,0,Table S2,[PI 34:3 – H]-,[M-H]-,831.50,831.503,-4,4,PI,C43H77O13P,lipid,Glycerophospholipids,yes,831.5029
+47,0,Table S2,[PI 34:2 – H]-,[M-H]-,833.54,833.519,25,25,PI,C43H79O13P,lipid,Glycerophospholipids,yes,833.5186
+48,0,Table S2,[PI 34:1 – H]-,[M-H]-,835.56,835.534,31,31,PI,C43H81O13P,lipid,Glycerophospholipids,yes,835.5342
+49,0,Table S2,[PI 35:6 – H]-,[M-H]-,839.48,839.472,10,10,PI,C44H73O13P,lipid,Glycerophospholipids,yes,839.4716
+49,1,Table S2,[SQDG 36:5 – H]-,[M-H]-,839.48,839.498,-21,21,SQDG,C45H76O12S,lipid,Glycerolipids,yes,839.4985
+50,0,Table S2,[PI 35:5 – H]-,[M-H]-,841.50,841.487,15,15,PI,C44H75O13P,lipid,Glycerophospholipids,yes,841.4873
+50,1,Table S2,[SQDG 36:4 – H]-,[M-H]-,841.50,841.514,-17,17,SQDG,C45H78O12S,lipid,Glycerolipids,yes,841.5141
+51,0,Table S2,[PI 35:4 – H]-,[M-H]-,843.51,843.503,8,8,PI,C44H77O13P,lipid,Glycerophospholipids,yes,843.5029
+51,1,Table S2,[SQDG 36:3 – H]-,[M-H]-,843.51,843.530,-24,24,SQDG,C45H80O12S,lipid,Glycerolipids,yes,843.5298
+52,0,Table S2,[Pheo a]-•,[M-H]-,870.60,870.566,39,39,,,pigment/other,,,
+53,0,Table S2,[Pheo b]-•,[M-H]-,886.60,886.561,44,44,,,pigment/other,,,

@@ -1,0 +1,10 @@
+dataset,peak,compound,ion,formula,published_category,predicted_category,p_lipid,set_95,agrees
+Krismer 2015,7,DGTS (32:4),[M+H]+,C42H73NO7,Glycerolipids,Prenol Lipids,0.878,Prenol Lipids,no
+Krismer 2015,10,DGTS (32:1),[M+H]+,C42H79NO7,Glycerolipids,Sphingolipids,0.958,,no
+Shanta 2020,21,DGDG 34:8,[M+K]+,C49H76O15,Glycerolipids,Polyketides,0.936,Polyketides,no
+Shanta 2020,30,DGDG 34:8,[M+Na]+,C49H76O15,Glycerolipids,Polyketides,0.936,Polyketides,no
+Shanta 2020,80,DGTS 32:1,[M+H]+,C42H79NO7,Glycerolipids,Sphingolipids,0.958,,no
+Li 2022,66,TAG 50:11,[M+Na]+,C53H80O6,Glycerolipids,Prenol Lipids,0.884,Prenol Lipids,no
+Li 2022,68,MGDG 38:10,[M+Na]+,C47H70O10,Glycerolipids,Fatty Acyls,0.782,Fatty Acyls|Prenol Lipids,no
+Li 2022,77,MGDG 36:11,[M+Na]+,C45H64O10,Glycerolipids,Prenol Lipids,0.548,Prenol Lipids,no
+Li 2022,83,MGDG 32:7,[M+Na]+,C41H64O10,Glycerolipids,Sterol Lipids,0.682,Sterol Lipids|Prenol Lipids,no

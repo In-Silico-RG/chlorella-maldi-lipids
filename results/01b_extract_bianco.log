@@ -1,0 +1,10 @@
+01b — Bianco et al. 2024, Table S2 (Chlorella vulgaris, MALDI-TOF, DAN/9AA, negative ions)
+  rows 61 (peaks 53; alternative assignments 8)
+  lipid rows with generated formula 58; consistent with the theoretical m/z (<0.0015 Da) 55
+  classes: FA 14, LPG 4, PA 3, PE 4, PG 11, PI 9, SQDG 12, SQMG 1
+    not used/inconsistent: peak 9 [FA 18:0 – H]- 283.2643 vs 283.248
+    not used/inconsistent: peak 10 [FA 18:4;1 – H]- 291.1966 vs 291.233
+    not used/inconsistent: peak 12 [FA 18:2;1 – H]- 295.2279 vs 295.263
+    not used/inconsistent: peak 20 [Pheo a- phytil]-•  vs 592.269
+    not used/inconsistent: peak 52 [Pheo a]-•  vs 870.566
+    not used/inconsistent: peak 53 [Pheo b]-•  vs 886.561
