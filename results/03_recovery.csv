@@ -1,0 +1,22 @@
+study,window,ppm,rows,searchable,recovered_all,consistent,recovered_consistent,formulas_consistent,formulas_recovered,fail_rules
+Calderon 2024,primary,20,40,39,33,34,33,32,31,0
+Calderon 2024,strict,10,40,39,17,34,17,32,16,0
+Calderon 2024,lenient,50,40,39,35,34,34,32,32,0
+Bianco 2024,primary,20,58,58,32,55,31,55,31,0
+Bianco 2024,strict,10,58,58,21,55,20,55,20,0
+Bianco 2024,lenient,50,58,58,53,55,52,55,52,0
+Krismer 2015,primary,2,17,17,17,17,17,16,16,0
+Krismer 2015,strict,1,17,17,17,17,17,16,16,0
+Krismer 2015,lenient,5,17,17,17,17,17,16,16,0
+Shanta 2020,primary,20,81,80,34,80,34,51,25,0
+Shanta 2020,strict,10,81,80,27,80,27,51,21,0
+Shanta 2020,lenient,50,81,80,39,80,39,51,27,0
+Li 2022,primary,20,84,84,17,73,15,59,14,0
+Li 2022,strict,10,84,84,10,73,10,59,10,0
+Li 2022,lenient,50,84,84,49,73,40,59,37,0
+five algal studies,primary,2/20,280,278,133,259,130,162,101,0
+five algal studies,strict,1/10,280,278,92,259,91,162,72,0
+five algal studies,lenient,5/50,280,278,193,259,182,162,138,0
+cocoa control,primary,20,17,17,17,16,16,13,13,0
+cocoa control,strict,10,17,17,15,16,14,13,12,0
+cocoa control,lenient,50,17,17,17,16,16,13,13,0

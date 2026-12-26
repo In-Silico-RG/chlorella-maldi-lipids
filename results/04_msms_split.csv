@@ -1,0 +1,14 @@
+study,msms,rows,consistent_searchable,recovered,recovered_strict_window,category_rows,heldout_agree,released_agree,alt_eligible,alt_unrestricted,alt_restricted
+Calderon 2024,no,40,34,33,33,35,35,35,39,8.0,2.0
+Bianco 2024,no,51,48,27,16,48,48,48,40,5.0,1.0
+Bianco 2024,other sample,7,7,4,4,7,7,7,5,2.0,0.0
+Krismer 2015,no,15,15,15,15,15,9,13,0,0.0,0.0
+Krismer 2015,this row,2,2,2,2,2,1,2,0,0.0,0.0
+Shanta 2020,no,49,49,18,16,49,45,47,25,3.0,3.0
+Shanta 2020,this row,32,31,16,15,31,25,30,10,1.0,1.0
+Li 2022,no,80,71,14,12,71,62,67,48,8.0,2.0
+Li 2022,this row,4,2,0,0,2,2,2,1,0.0,0.0
+five algal studies,no,235,217,107,92,218,199,210,152,24.0,8.0
+five algal studies,other sample,7,7,4,4,7,7,7,5,2.0,0.0
+five algal studies,this row,38,35,18,17,35,28,34,11,1.0,1.0
+cocoa control,no,17,16,16,16,16,16,16,17,0.0,0.0

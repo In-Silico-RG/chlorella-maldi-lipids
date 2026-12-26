@@ -1,0 +1,22 @@
+study,window,ppm,eligible_rows,alt_rows,alt_rows_accepted
+Calderon 2024,primary,20,39,8.0,8.0
+Calderon 2024,strict,10,39,3.5,3.5
+Calderon 2024,lenient,50,39,11.0,11.0
+Bianco 2024,primary,20,45,7.0,6.0
+Bianco 2024,strict,10,45,6.0,6.0
+Bianco 2024,lenient,50,45,10.0,9.0
+Krismer 2015,primary,2,0,0.0,0.0
+Krismer 2015,strict,1,0,0.0,0.0
+Krismer 2015,lenient,5,0,0.0,0.0
+Shanta 2020,primary,20,35,4.0,4.0
+Shanta 2020,strict,10,35,2.0,2.0
+Shanta 2020,lenient,50,35,9.0,8.0
+Li 2022,primary,20,49,8.0,8.0
+Li 2022,strict,10,49,4.0,4.0
+Li 2022,lenient,50,49,10.0,10.0
+five algal studies,primary,2/20,168,27.0,26.0
+five algal studies,strict,1/10,168,15.5,15.5
+five algal studies,lenient,5/50,168,40.0,38.0
+cocoa control,primary,20,17,0.0,0.0
+cocoa control,strict,10,17,0.0,0.0
+cocoa control,lenient,50,17,4.0,4.0

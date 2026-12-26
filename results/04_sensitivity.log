@@ -1,0 +1,300 @@
+04 — ALGAL MALDI, POST HOC SENSITIVITY
+candidates: 395,393 rows, 184,142 distinct formulas
+
+=== recovery
+             study  window               allowance  consistent  recovered
+     Calderon 2024 primary       per row (Li 2022)          34         33
+     Calderon 2024 primary          step-3 setting          34         33
+     Calderon 2024 primary per row (Li and Shanta)          34         33
+     Calderon 2024 primary    none (strict window)          34         33
+     Calderon 2024  strict       per row (Li 2022)          34         17
+     Calderon 2024  strict          step-3 setting          34         17
+     Calderon 2024  strict per row (Li and Shanta)          34         17
+     Calderon 2024  strict    none (strict window)          34         16
+     Calderon 2024 lenient       per row (Li 2022)          34         34
+     Calderon 2024 lenient          step-3 setting          34         34
+     Calderon 2024 lenient per row (Li and Shanta)          34         34
+     Calderon 2024 lenient    none (strict window)          34         34
+       Bianco 2024 primary       per row (Li 2022)          55         31
+       Bianco 2024 primary          step-3 setting          55         31
+       Bianco 2024 primary per row (Li and Shanta)          55         31
+       Bianco 2024 primary    none (strict window)          55         20
+       Bianco 2024  strict       per row (Li 2022)          55         20
+       Bianco 2024  strict          step-3 setting          55         20
+       Bianco 2024  strict per row (Li and Shanta)          55         20
+       Bianco 2024  strict    none (strict window)          55         10
+       Bianco 2024 lenient       per row (Li 2022)          55         52
+       Bianco 2024 lenient          step-3 setting          55         52
+       Bianco 2024 lenient per row (Li and Shanta)          55         52
+       Bianco 2024 lenient    none (strict window)          55         50
+      Krismer 2015 primary       per row (Li 2022)          17         17
+      Krismer 2015 primary          step-3 setting          17         17
+      Krismer 2015 primary per row (Li and Shanta)          17         17
+      Krismer 2015 primary    none (strict window)          17         17
+      Krismer 2015  strict       per row (Li 2022)          17         17
+      Krismer 2015  strict          step-3 setting          17         17
+      Krismer 2015  strict per row (Li and Shanta)          17         17
+      Krismer 2015  strict    none (strict window)          17         17
+      Krismer 2015 lenient       per row (Li 2022)          17         17
+      Krismer 2015 lenient          step-3 setting          17         17
+      Krismer 2015 lenient per row (Li and Shanta)          17         17
+      Krismer 2015 lenient    none (strict window)          17         17
+       Shanta 2020 primary       per row (Li 2022)          80         34
+       Shanta 2020 primary          step-3 setting          80         34
+       Shanta 2020 primary per row (Li and Shanta)          80         34
+       Shanta 2020 primary    none (strict window)          80         31
+       Shanta 2020  strict       per row (Li 2022)          80         27
+       Shanta 2020  strict          step-3 setting          80         27
+       Shanta 2020  strict per row (Li and Shanta)          80         27
+       Shanta 2020  strict    none (strict window)          80         23
+       Shanta 2020 lenient       per row (Li 2022)          80         39
+       Shanta 2020 lenient          step-3 setting          80         39
+       Shanta 2020 lenient per row (Li and Shanta)          80         40
+       Shanta 2020 lenient    none (strict window)          80         39
+           Li 2022 primary       per row (Li 2022)          73         14
+           Li 2022 primary          step-3 setting          73         15
+           Li 2022 primary per row (Li and Shanta)          73         14
+           Li 2022 primary    none (strict window)          73         12
+           Li 2022  strict       per row (Li 2022)          73          9
+           Li 2022  strict          step-3 setting          73         10
+           Li 2022  strict per row (Li and Shanta)          73          9
+           Li 2022  strict    none (strict window)          73          5
+           Li 2022 lenient       per row (Li 2022)          73         40
+           Li 2022 lenient          step-3 setting          73         40
+           Li 2022 lenient per row (Li and Shanta)          73         40
+           Li 2022 lenient    none (strict window)          73         37
+five algal studies primary       per row (Li 2022)         259        129
+five algal studies primary          step-3 setting         259        130
+five algal studies primary per row (Li and Shanta)         259        129
+five algal studies primary    none (strict window)         259        113
+five algal studies  strict       per row (Li 2022)         259         90
+five algal studies  strict          step-3 setting         259         91
+five algal studies  strict per row (Li and Shanta)         259         90
+five algal studies  strict    none (strict window)         259         71
+five algal studies lenient       per row (Li 2022)         259        182
+five algal studies lenient          step-3 setting         259        182
+five algal studies lenient per row (Li and Shanta)         259        183
+five algal studies lenient    none (strict window)         259        177
+     cocoa control primary       per row (Li 2022)          16         16
+     cocoa control primary          step-3 setting          16         16
+     cocoa control primary per row (Li and Shanta)          16         16
+     cocoa control primary    none (strict window)          16         16
+     cocoa control  strict       per row (Li 2022)          16         14
+     cocoa control  strict          step-3 setting          16         14
+     cocoa control  strict per row (Li and Shanta)          16         14
+     cocoa control  strict    none (strict window)          16         13
+     cocoa control lenient       per row (Li 2022)          16         16
+     cocoa control lenient          step-3 setting          16         16
+     cocoa control lenient per row (Li and Shanta)          16         16
+     cocoa control lenient    none (strict window)          16         16
+
+=== candidates
+             study  window      set      q25  median      q75
+     Calderon 2024 primary      all  196.750  350.50  488.750
+     Calderon 2024 primary   listed    2.000    3.00    4.250
+     Calderon 2024 primary accepted   13.500   17.00   21.750
+     Calderon 2024  strict      all   99.750  183.50  253.250
+     Calderon 2024  strict   listed    1.000    2.00    2.500
+     Calderon 2024  strict accepted    6.250    8.00   10.500
+     Calderon 2024 lenient      all  490.000  866.50 1182.250
+     Calderon 2024 lenient   listed    4.000    7.00   10.250
+     Calderon 2024 lenient accepted   33.250   40.50   48.500
+       Bianco 2024 primary      all  173.750  345.00  424.000
+       Bianco 2024 primary   listed    2.000    2.00    3.000
+       Bianco 2024 primary accepted    3.000   12.00   15.000
+       Bianco 2024  strict      all  118.000  216.00  260.000
+       Bianco 2024  strict   listed    1.000    1.00    2.000
+       Bianco 2024  strict accepted    2.250    8.00   10.000
+       Bianco 2024 lenient      all  349.000  722.00  901.000
+       Bianco 2024 lenient   listed    3.000    5.00    6.750
+       Bianco 2024 lenient accepted    6.250   27.50   31.000
+      Krismer 2015 primary      all   10.000   12.00   65.000
+      Krismer 2015 primary   listed    0.000    0.00    1.000
+      Krismer 2015 primary accepted    1.000    1.00    2.000
+      Krismer 2015  strict      all    4.000    6.00   33.000
+      Krismer 2015  strict   listed    0.000    0.00    1.000
+      Krismer 2015  strict accepted    1.000    1.00    1.000
+      Krismer 2015 lenient      all   26.000   29.00  156.000
+      Krismer 2015 lenient   listed    0.000    1.00    1.000
+      Krismer 2015 lenient accepted    2.000    2.00    6.000
+       Shanta 2020 primary      all  700.750  836.00 1121.500
+       Shanta 2020 primary   listed    1.750    3.00    4.250
+       Shanta 2020 primary accepted   23.000   30.50   33.000
+       Shanta 2020  strict      all  431.000  503.00  670.000
+       Shanta 2020  strict   listed    1.000    2.00    3.000
+       Shanta 2020  strict accepted   14.750   18.00   20.000
+       Shanta 2020 lenient      all 1534.250 1806.00 2463.750
+       Shanta 2020 lenient   listed    4.000    6.00    9.000
+       Shanta 2020 lenient accepted   50.750   63.00   69.000
+           Li 2022 primary      all  436.750  688.50  838.000
+           Li 2022 primary   listed    2.000    3.00    4.000
+           Li 2022 primary accepted   22.000   25.00   30.250
+           Li 2022  strict      all  234.750  419.50  503.000
+           Li 2022  strict   listed    1.000    1.00    2.000
+           Li 2022  strict accepted   11.000   14.50   19.000
+           Li 2022 lenient      all 1041.000 1558.00 1778.500
+           Li 2022 lenient   listed    4.000    6.00    9.000
+           Li 2022 lenient accepted   51.000   59.00   65.000
+five algal studies primary      all  265.125  533.75  796.250
+five algal studies primary   listed    1.125    3.00    4.000
+five algal studies primary accepted   12.125   21.25   29.000
+five algal studies  strict      all  154.750  281.00  489.750
+five algal studies  strict   listed    1.000    1.00    2.000
+five algal studies  strict accepted    7.000   11.00   18.000
+five algal studies lenient      all  600.500 1185.50 1739.500
+five algal studies lenient   listed    4.000    6.00    8.375
+five algal studies lenient accepted   28.000   49.00   63.000
+     cocoa control primary      all  161.000  214.00  236.000
+     cocoa control primary   listed    2.000    2.00    2.000
+     cocoa control primary accepted   10.000   12.00   13.000
+     cocoa control  strict      all   87.000  111.00  122.000
+     cocoa control  strict   listed    1.000    2.00    2.000
+     cocoa control  strict accepted    3.000    5.00    6.000
+     cocoa control lenient      all  411.000  509.00  588.000
+     cocoa control lenient   listed    3.000    4.00    6.000
+     cocoa control lenient accepted   23.000   29.00   32.000
+
+=== alternative_counts
+             study  window                                                  variant  eligible_rows  alt_rows  alt_rows_accepted
+     Calderon 2024 primary                                             unrestricted             39       8.0                8.0
+     Calderon 2024 primary                              source excluded (same peak)             39       8.0                8.0
+     Calderon 2024 primary                                                 ion rule             39       2.0                2.0
+     Calderon 2024 primary                               ion rule + source excluded             39       2.0                2.0
+     Calderon 2024 primary                      ion rule + source excluded anywhere             39       2.0                2.0
+     Calderon 2024 primary ion rule (galactolipid [M-H]- allowed) + source excluded             39       2.0                2.0
+     Calderon 2024  strict                                             unrestricted             39       3.5                3.5
+     Calderon 2024  strict                              source excluded (same peak)             39       3.5                3.5
+     Calderon 2024  strict                                                 ion rule             39       1.0                1.0
+     Calderon 2024  strict                               ion rule + source excluded             39       1.0                1.0
+     Calderon 2024  strict                      ion rule + source excluded anywhere             39       1.0                1.0
+     Calderon 2024  strict ion rule (galactolipid [M-H]- allowed) + source excluded             39       1.0                1.0
+     Calderon 2024 lenient                                             unrestricted             39      11.0               11.0
+     Calderon 2024 lenient                              source excluded (same peak)             39      11.0               11.0
+     Calderon 2024 lenient                                                 ion rule             39       3.5                3.5
+     Calderon 2024 lenient                               ion rule + source excluded             39       3.5                3.5
+     Calderon 2024 lenient                      ion rule + source excluded anywhere             39       3.5                3.5
+     Calderon 2024 lenient ion rule (galactolipid [M-H]- allowed) + source excluded             39       3.5                3.5
+       Bianco 2024 primary                                             unrestricted             45       7.0                6.0
+       Bianco 2024 primary                              source excluded (same peak)             45       5.0                5.0
+       Bianco 2024 primary                                                 ion rule             45       3.0                2.0
+       Bianco 2024 primary                               ion rule + source excluded             45       1.0                1.0
+       Bianco 2024 primary                      ion rule + source excluded anywhere             45       1.0                1.0
+       Bianco 2024 primary ion rule (galactolipid [M-H]- allowed) + source excluded             45       4.0                4.0
+       Bianco 2024  strict                                             unrestricted             45       6.0                6.0
+       Bianco 2024  strict                              source excluded (same peak)             45       5.0                5.0
+       Bianco 2024  strict                                                 ion rule             45       1.0                1.0
+       Bianco 2024  strict                               ion rule + source excluded             45       0.0                0.0
+       Bianco 2024  strict                      ion rule + source excluded anywhere             45       0.0                0.0
+       Bianco 2024  strict ion rule (galactolipid [M-H]- allowed) + source excluded             45       4.0                4.0
+       Bianco 2024 lenient                                             unrestricted             45      10.0                9.0
+       Bianco 2024 lenient                              source excluded (same peak)             45       8.0                8.0
+       Bianco 2024 lenient                                                 ion rule             45       5.0                4.0
+       Bianco 2024 lenient                               ion rule + source excluded             45       2.0                2.0
+       Bianco 2024 lenient                      ion rule + source excluded anywhere             45       2.0                2.0
+       Bianco 2024 lenient ion rule (galactolipid [M-H]- allowed) + source excluded             45       7.0                7.0
+      Krismer 2015 primary                                             unrestricted              0       0.0                0.0
+      Krismer 2015 primary                              source excluded (same peak)              0       0.0                0.0
+      Krismer 2015 primary                                                 ion rule              0       0.0                0.0
+      Krismer 2015 primary                               ion rule + source excluded              0       0.0                0.0
+      Krismer 2015 primary                      ion rule + source excluded anywhere              0       0.0                0.0
+      Krismer 2015 primary ion rule (galactolipid [M-H]- allowed) + source excluded              0       0.0                0.0
+      Krismer 2015  strict                                             unrestricted              0       0.0                0.0
+      Krismer 2015  strict                              source excluded (same peak)              0       0.0                0.0
+      Krismer 2015  strict                                                 ion rule              0       0.0                0.0
+      Krismer 2015  strict                               ion rule + source excluded              0       0.0                0.0
+      Krismer 2015  strict                      ion rule + source excluded anywhere              0       0.0                0.0
+      Krismer 2015  strict ion rule (galactolipid [M-H]- allowed) + source excluded              0       0.0                0.0
+      Krismer 2015 lenient                                             unrestricted              0       0.0                0.0
+      Krismer 2015 lenient                              source excluded (same peak)              0       0.0                0.0
+      Krismer 2015 lenient                                                 ion rule              0       0.0                0.0
+      Krismer 2015 lenient                               ion rule + source excluded              0       0.0                0.0
+      Krismer 2015 lenient                      ion rule + source excluded anywhere              0       0.0                0.0
+      Krismer 2015 lenient ion rule (galactolipid [M-H]- allowed) + source excluded              0       0.0                0.0
+       Shanta 2020 primary                                             unrestricted             35       4.0                4.0
+       Shanta 2020 primary                              source excluded (same peak)             35       4.0                4.0
+       Shanta 2020 primary                                                 ion rule             35       4.0                4.0
+       Shanta 2020 primary                               ion rule + source excluded             35       4.0                4.0
+       Shanta 2020 primary                      ion rule + source excluded anywhere             35       4.0                4.0
+       Shanta 2020 primary ion rule (galactolipid [M-H]- allowed) + source excluded             35       4.0                4.0
+       Shanta 2020  strict                                             unrestricted             35       2.0                2.0
+       Shanta 2020  strict                              source excluded (same peak)             35       2.0                2.0
+       Shanta 2020  strict                                                 ion rule             35       2.0                2.0
+       Shanta 2020  strict                               ion rule + source excluded             35       2.0                2.0
+       Shanta 2020  strict                      ion rule + source excluded anywhere             35       2.0                2.0
+       Shanta 2020  strict ion rule (galactolipid [M-H]- allowed) + source excluded             35       2.0                2.0
+       Shanta 2020 lenient                                             unrestricted             35       9.0                8.0
+       Shanta 2020 lenient                              source excluded (same peak)             35       9.0                8.0
+       Shanta 2020 lenient                                                 ion rule             35       5.0                5.0
+       Shanta 2020 lenient                               ion rule + source excluded             35       5.0                5.0
+       Shanta 2020 lenient                      ion rule + source excluded anywhere             35       5.0                5.0
+       Shanta 2020 lenient ion rule (galactolipid [M-H]- allowed) + source excluded             35       5.0                5.0
+           Li 2022 primary                                             unrestricted             49       8.0                8.0
+           Li 2022 primary                              source excluded (same peak)             49       8.0                8.0
+           Li 2022 primary                                                 ion rule             49       2.0                2.0
+           Li 2022 primary                               ion rule + source excluded             49       2.0                2.0
+           Li 2022 primary                      ion rule + source excluded anywhere             49       2.0                2.0
+           Li 2022 primary ion rule (galactolipid [M-H]- allowed) + source excluded             49       2.0                2.0
+           Li 2022  strict                                             unrestricted             49       3.0                3.0
+           Li 2022  strict                              source excluded (same peak)             49       3.0                3.0
+           Li 2022  strict                                                 ion rule             49       0.0                0.0
+           Li 2022  strict                               ion rule + source excluded             49       0.0                0.0
+           Li 2022  strict                      ion rule + source excluded anywhere             49       0.0                0.0
+           Li 2022  strict ion rule (galactolipid [M-H]- allowed) + source excluded             49       0.0                0.0
+           Li 2022 lenient                                             unrestricted             49      10.0               10.0
+           Li 2022 lenient                              source excluded (same peak)             49      10.0               10.0
+           Li 2022 lenient                                                 ion rule             49       4.0                4.0
+           Li 2022 lenient                               ion rule + source excluded             49       4.0                4.0
+           Li 2022 lenient                      ion rule + source excluded anywhere             49       4.0                4.0
+           Li 2022 lenient ion rule (galactolipid [M-H]- allowed) + source excluded             49       4.0                4.0
+five algal studies primary                                             unrestricted            168      27.0               26.0
+five algal studies primary                              source excluded (same peak)            168      25.0               25.0
+five algal studies primary                                                 ion rule            168      11.0               10.0
+five algal studies primary                               ion rule + source excluded            168       9.0                9.0
+five algal studies primary                      ion rule + source excluded anywhere            168       9.0                9.0
+five algal studies primary ion rule (galactolipid [M-H]- allowed) + source excluded            168      12.0               12.0
+five algal studies  strict                                             unrestricted            168      14.5               14.5
+five algal studies  strict                              source excluded (same peak)            168      13.5               13.5
+five algal studies  strict                                                 ion rule            168       4.0                4.0
+five algal studies  strict                               ion rule + source excluded            168       3.0                3.0
+five algal studies  strict                      ion rule + source excluded anywhere            168       3.0                3.0
+five algal studies  strict ion rule (galactolipid [M-H]- allowed) + source excluded            168       7.0                7.0
+five algal studies lenient                                             unrestricted            168      40.0               38.0
+five algal studies lenient                              source excluded (same peak)            168      38.0               37.0
+five algal studies lenient                                                 ion rule            168      17.5               16.5
+five algal studies lenient                               ion rule + source excluded            168      14.5               14.5
+five algal studies lenient                      ion rule + source excluded anywhere            168      14.5               14.5
+five algal studies lenient ion rule (galactolipid [M-H]- allowed) + source excluded            168      19.5               19.5
+     cocoa control primary                                             unrestricted             17       0.0                0.0
+     cocoa control primary                              source excluded (same peak)             17       0.0                0.0
+     cocoa control primary                                                 ion rule             17       0.0                0.0
+     cocoa control primary                               ion rule + source excluded             17       0.0                0.0
+     cocoa control primary                      ion rule + source excluded anywhere             17       0.0                0.0
+     cocoa control primary ion rule (galactolipid [M-H]- allowed) + source excluded             17       0.0                0.0
+     cocoa control  strict                                             unrestricted             17       0.0                0.0
+     cocoa control  strict                              source excluded (same peak)             17       0.0                0.0
+     cocoa control  strict                                                 ion rule             17       0.0                0.0
+     cocoa control  strict                               ion rule + source excluded             17       0.0                0.0
+     cocoa control  strict                      ion rule + source excluded anywhere             17       0.0                0.0
+     cocoa control  strict ion rule (galactolipid [M-H]- allowed) + source excluded             17       0.0                0.0
+     cocoa control lenient                                             unrestricted             17       4.0                4.0
+     cocoa control lenient                              source excluded (same peak)             17       4.0                4.0
+     cocoa control lenient                                                 ion rule             17       3.0                3.0
+     cocoa control lenient                               ion rule + source excluded             17       3.0                3.0
+     cocoa control lenient                      ion rule + source excluded anywhere             17       3.0                3.0
+     cocoa control lenient ion rule (galactolipid [M-H]- allowed) + source excluded             17       3.0                3.0
+
+=== msms_split
+             study         msms  rows  consistent_searchable  recovered  recovered_strict_window  category_rows  heldout_agree  released_agree  alt_eligible  alt_unrestricted  alt_restricted
+     Calderon 2024           no    40                     34         33                       33             35             35              35            39               8.0             2.0
+       Bianco 2024           no    51                     48         27                       16             48             48              48            40               5.0             1.0
+       Bianco 2024 other sample     7                      7          4                        4              7              7               7             5               2.0             0.0
+      Krismer 2015           no    15                     15         15                       15             15              9              13             0               0.0             0.0
+      Krismer 2015     this row     2                      2          2                        2              2              1               2             0               0.0             0.0
+       Shanta 2020           no    49                     49         18                       16             49             45              47            25               3.0             3.0
+       Shanta 2020     this row    32                     31         16                       15             31             25              30            10               1.0             1.0
+           Li 2022           no    80                     71         14                       12             71             62              67            48               8.0             2.0
+           Li 2022     this row     4                      2          0                        0              2              2               2             1               0.0             0.0
+five algal studies           no   235                    217        107                       92            218            199             210           152              24.0             8.0
+five algal studies other sample     7                      7          4                        4              7              7               7             5               2.0             0.0
+five algal studies     this row    38                     35         18                       17             35             28              34            11               1.0             1.0
+     cocoa control           no    17                     16         16                       16             16             16              16            17               0.0             0.0

@@ -1,0 +1,85 @@
+study,window,allowance,consistent,recovered
+Calderon 2024,primary,per row (Li 2022),34,33
+Calderon 2024,primary,step-3 setting,34,33
+Calderon 2024,primary,per row (Li and Shanta),34,33
+Calderon 2024,primary,none (strict window),34,33
+Calderon 2024,strict,per row (Li 2022),34,17
+Calderon 2024,strict,step-3 setting,34,17
+Calderon 2024,strict,per row (Li and Shanta),34,17
+Calderon 2024,strict,none (strict window),34,16
+Calderon 2024,lenient,per row (Li 2022),34,34
+Calderon 2024,lenient,step-3 setting,34,34
+Calderon 2024,lenient,per row (Li and Shanta),34,34
+Calderon 2024,lenient,none (strict window),34,34
+Bianco 2024,primary,per row (Li 2022),55,31
+Bianco 2024,primary,step-3 setting,55,31
+Bianco 2024,primary,per row (Li and Shanta),55,31
+Bianco 2024,primary,none (strict window),55,20
+Bianco 2024,strict,per row (Li 2022),55,20
+Bianco 2024,strict,step-3 setting,55,20
+Bianco 2024,strict,per row (Li and Shanta),55,20
+Bianco 2024,strict,none (strict window),55,10
+Bianco 2024,lenient,per row (Li 2022),55,52
+Bianco 2024,lenient,step-3 setting,55,52
+Bianco 2024,lenient,per row (Li and Shanta),55,52
+Bianco 2024,lenient,none (strict window),55,50
+Krismer 2015,primary,per row (Li 2022),17,17
+Krismer 2015,primary,step-3 setting,17,17
+Krismer 2015,primary,per row (Li and Shanta),17,17
+Krismer 2015,primary,none (strict window),17,17
+Krismer 2015,strict,per row (Li 2022),17,17
+Krismer 2015,strict,step-3 setting,17,17
+Krismer 2015,strict,per row (Li and Shanta),17,17
+Krismer 2015,strict,none (strict window),17,17
+Krismer 2015,lenient,per row (Li 2022),17,17
+Krismer 2015,lenient,step-3 setting,17,17
+Krismer 2015,lenient,per row (Li and Shanta),17,17
+Krismer 2015,lenient,none (strict window),17,17
+Shanta 2020,primary,per row (Li 2022),80,34
+Shanta 2020,primary,step-3 setting,80,34
+Shanta 2020,primary,per row (Li and Shanta),80,34
+Shanta 2020,primary,none (strict window),80,31
+Shanta 2020,strict,per row (Li 2022),80,27
+Shanta 2020,strict,step-3 setting,80,27
+Shanta 2020,strict,per row (Li and Shanta),80,27
+Shanta 2020,strict,none (strict window),80,23
+Shanta 2020,lenient,per row (Li 2022),80,39
+Shanta 2020,lenient,step-3 setting,80,39
+Shanta 2020,lenient,per row (Li and Shanta),80,40
+Shanta 2020,lenient,none (strict window),80,39
+Li 2022,primary,per row (Li 2022),73,14
+Li 2022,primary,step-3 setting,73,15
+Li 2022,primary,per row (Li and Shanta),73,14
+Li 2022,primary,none (strict window),73,12
+Li 2022,strict,per row (Li 2022),73,9
+Li 2022,strict,step-3 setting,73,10
+Li 2022,strict,per row (Li and Shanta),73,9
+Li 2022,strict,none (strict window),73,5
+Li 2022,lenient,per row (Li 2022),73,40
+Li 2022,lenient,step-3 setting,73,40
+Li 2022,lenient,per row (Li and Shanta),73,40
+Li 2022,lenient,none (strict window),73,37
+five algal studies,primary,per row (Li 2022),259,129
+five algal studies,primary,step-3 setting,259,130
+five algal studies,primary,per row (Li and Shanta),259,129
+five algal studies,primary,none (strict window),259,113
+five algal studies,strict,per row (Li 2022),259,90
+five algal studies,strict,step-3 setting,259,91
+five algal studies,strict,per row (Li and Shanta),259,90
+five algal studies,strict,none (strict window),259,71
+five algal studies,lenient,per row (Li 2022),259,182
+five algal studies,lenient,step-3 setting,259,182
+five algal studies,lenient,per row (Li and Shanta),259,183
+five algal studies,lenient,none (strict window),259,177
+cocoa control,primary,per row (Li 2022),16,16
+cocoa control,primary,step-3 setting,16,16
+cocoa control,primary,per row (Li and Shanta),16,16
+cocoa control,primary,none (strict window),16,16
+cocoa control,strict,per row (Li 2022),16,14
+cocoa control,strict,step-3 setting,16,14
+cocoa control,strict,per row (Li and Shanta),16,14
+cocoa control,strict,none (strict window),16,13
+cocoa control,lenient,per row (Li 2022),16,16
+cocoa control,lenient,step-3 setting,16,16
+cocoa control,lenient,per row (Li and Shanta),16,16
+cocoa control,lenient,none (strict window),16,16

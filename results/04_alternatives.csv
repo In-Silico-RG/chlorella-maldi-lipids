@@ -1,0 +1,11 @@
+study,idx,compound,published_ion,formula,ion,kind,ppm,accepted
+Calderon 2024,16,PS(20:1/22:6),[M+Na]+,C46H79NO8,[M+K]+,betaine,8.36,True
+Calderon 2024,35,PE(18:2/22:2),[M+H]+,C46H79NO8,[M+Na]+,betaine,0.12,True
+Calderon 2024,37,PC(18:0/20:2),[M+H]+,C50H87NO7,[M+H]+,betaine,12.94,True
+Bianco 2024,80,[PG 38:5 – H]-,[M-H]-,C41H80O12S,[M-H]-,sulfo,18.57,True
+Shanta 2020,158,TAG 52:6,[M+K]+,C45H86O12S,[M+K]+,sulfo,8.82,True
+Shanta 2020,159,TAG 52:7,[M+K]+,C45H84O15,[M+Na]+,galacto,16.63,True
+Shanta 2020,166,TAG 52:6,[M+Na]+,C45H86O12S,[M+Na]+,sulfo,0.0,True
+Shanta 2020,173,TAG 50:5,[M+K]+,C43H84O12S,[M+K]+,sulfo,15.62,True
+Li 2022,257,TAG 52:11,[M+Na]+,C43H84O12S,[M+K]+,sulfo,16.15,True
+Li 2022,258,TAG 50:5,[M+K]+,C43H84O12S,[M+K]+,sulfo,16.15,True

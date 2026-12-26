@@ -1,0 +1,127 @@
+study,window,variant,eligible_rows,alt_rows,alt_rows_accepted
+Calderon 2024,primary,unrestricted,39,8.0,8.0
+Calderon 2024,primary,source excluded (same peak),39,8.0,8.0
+Calderon 2024,primary,ion rule,39,2.0,2.0
+Calderon 2024,primary,ion rule + source excluded,39,2.0,2.0
+Calderon 2024,primary,ion rule + source excluded anywhere,39,2.0,2.0
+Calderon 2024,primary,ion rule (galactolipid [M-H]- allowed) + source excluded,39,2.0,2.0
+Calderon 2024,strict,unrestricted,39,3.5,3.5
+Calderon 2024,strict,source excluded (same peak),39,3.5,3.5
+Calderon 2024,strict,ion rule,39,1.0,1.0
+Calderon 2024,strict,ion rule + source excluded,39,1.0,1.0
+Calderon 2024,strict,ion rule + source excluded anywhere,39,1.0,1.0
+Calderon 2024,strict,ion rule (galactolipid [M-H]- allowed) + source excluded,39,1.0,1.0
+Calderon 2024,lenient,unrestricted,39,11.0,11.0
+Calderon 2024,lenient,source excluded (same peak),39,11.0,11.0
+Calderon 2024,lenient,ion rule,39,3.5,3.5
+Calderon 2024,lenient,ion rule + source excluded,39,3.5,3.5
+Calderon 2024,lenient,ion rule + source excluded anywhere,39,3.5,3.5
+Calderon 2024,lenient,ion rule (galactolipid [M-H]- allowed) + source excluded,39,3.5,3.5
+Bianco 2024,primary,unrestricted,45,7.0,6.0
+Bianco 2024,primary,source excluded (same peak),45,5.0,5.0
+Bianco 2024,primary,ion rule,45,3.0,2.0
+Bianco 2024,primary,ion rule + source excluded,45,1.0,1.0
+Bianco 2024,primary,ion rule + source excluded anywhere,45,1.0,1.0
+Bianco 2024,primary,ion rule (galactolipid [M-H]- allowed) + source excluded,45,4.0,4.0
+Bianco 2024,strict,unrestricted,45,6.0,6.0
+Bianco 2024,strict,source excluded (same peak),45,5.0,5.0
+Bianco 2024,strict,ion rule,45,1.0,1.0
+Bianco 2024,strict,ion rule + source excluded,45,0.0,0.0
+Bianco 2024,strict,ion rule + source excluded anywhere,45,0.0,0.0
+Bianco 2024,strict,ion rule (galactolipid [M-H]- allowed) + source excluded,45,4.0,4.0
+Bianco 2024,lenient,unrestricted,45,10.0,9.0
+Bianco 2024,lenient,source excluded (same peak),45,8.0,8.0
+Bianco 2024,lenient,ion rule,45,5.0,4.0
+Bianco 2024,lenient,ion rule + source excluded,45,2.0,2.0
+Bianco 2024,lenient,ion rule + source excluded anywhere,45,2.0,2.0
+Bianco 2024,lenient,ion rule (galactolipid [M-H]- allowed) + source excluded,45,7.0,7.0
+Krismer 2015,primary,unrestricted,0,0.0,0.0
+Krismer 2015,primary,source excluded (same peak),0,0.0,0.0
+Krismer 2015,primary,ion rule,0,0.0,0.0
+Krismer 2015,primary,ion rule + source excluded,0,0.0,0.0
+Krismer 2015,primary,ion rule + source excluded anywhere,0,0.0,0.0
+Krismer 2015,primary,ion rule (galactolipid [M-H]- allowed) + source excluded,0,0.0,0.0
+Krismer 2015,strict,unrestricted,0,0.0,0.0
+Krismer 2015,strict,source excluded (same peak),0,0.0,0.0
+Krismer 2015,strict,ion rule,0,0.0,0.0
+Krismer 2015,strict,ion rule + source excluded,0,0.0,0.0
+Krismer 2015,strict,ion rule + source excluded anywhere,0,0.0,0.0
+Krismer 2015,strict,ion rule (galactolipid [M-H]- allowed) + source excluded,0,0.0,0.0
+Krismer 2015,lenient,unrestricted,0,0.0,0.0
+Krismer 2015,lenient,source excluded (same peak),0,0.0,0.0
+Krismer 2015,lenient,ion rule,0,0.0,0.0
+Krismer 2015,lenient,ion rule + source excluded,0,0.0,0.0
+Krismer 2015,lenient,ion rule + source excluded anywhere,0,0.0,0.0
+Krismer 2015,lenient,ion rule (galactolipid [M-H]- allowed) + source excluded,0,0.0,0.0
+Shanta 2020,primary,unrestricted,35,4.0,4.0
+Shanta 2020,primary,source excluded (same peak),35,4.0,4.0
+Shanta 2020,primary,ion rule,35,4.0,4.0
+Shanta 2020,primary,ion rule + source excluded,35,4.0,4.0
+Shanta 2020,primary,ion rule + source excluded anywhere,35,4.0,4.0
+Shanta 2020,primary,ion rule (galactolipid [M-H]- allowed) + source excluded,35,4.0,4.0
+Shanta 2020,strict,unrestricted,35,2.0,2.0
+Shanta 2020,strict,source excluded (same peak),35,2.0,2.0
+Shanta 2020,strict,ion rule,35,2.0,2.0
+Shanta 2020,strict,ion rule + source excluded,35,2.0,2.0
+Shanta 2020,strict,ion rule + source excluded anywhere,35,2.0,2.0
+Shanta 2020,strict,ion rule (galactolipid [M-H]- allowed) + source excluded,35,2.0,2.0
+Shanta 2020,lenient,unrestricted,35,9.0,8.0
+Shanta 2020,lenient,source excluded (same peak),35,9.0,8.0
+Shanta 2020,lenient,ion rule,35,5.0,5.0
+Shanta 2020,lenient,ion rule + source excluded,35,5.0,5.0
+Shanta 2020,lenient,ion rule + source excluded anywhere,35,5.0,5.0
+Shanta 2020,lenient,ion rule (galactolipid [M-H]- allowed) + source excluded,35,5.0,5.0
+Li 2022,primary,unrestricted,49,8.0,8.0
+Li 2022,primary,source excluded (same peak),49,8.0,8.0
+Li 2022,primary,ion rule,49,2.0,2.0
+Li 2022,primary,ion rule + source excluded,49,2.0,2.0
+Li 2022,primary,ion rule + source excluded anywhere,49,2.0,2.0
+Li 2022,primary,ion rule (galactolipid [M-H]- allowed) + source excluded,49,2.0,2.0
+Li 2022,strict,unrestricted,49,3.0,3.0
+Li 2022,strict,source excluded (same peak),49,3.0,3.0
+Li 2022,strict,ion rule,49,0.0,0.0
+Li 2022,strict,ion rule + source excluded,49,0.0,0.0
+Li 2022,strict,ion rule + source excluded anywhere,49,0.0,0.0
+Li 2022,strict,ion rule (galactolipid [M-H]- allowed) + source excluded,49,0.0,0.0
+Li 2022,lenient,unrestricted,49,10.0,10.0
+Li 2022,lenient,source excluded (same peak),49,10.0,10.0
+Li 2022,lenient,ion rule,49,4.0,4.0
+Li 2022,lenient,ion rule + source excluded,49,4.0,4.0
+Li 2022,lenient,ion rule + source excluded anywhere,49,4.0,4.0
+Li 2022,lenient,ion rule (galactolipid [M-H]- allowed) + source excluded,49,4.0,4.0
+five algal studies,primary,unrestricted,168,27.0,26.0
+five algal studies,primary,source excluded (same peak),168,25.0,25.0
+five algal studies,primary,ion rule,168,11.0,10.0
+five algal studies,primary,ion rule + source excluded,168,9.0,9.0
+five algal studies,primary,ion rule + source excluded anywhere,168,9.0,9.0
+five algal studies,primary,ion rule (galactolipid [M-H]- allowed) + source excluded,168,12.0,12.0
+five algal studies,strict,unrestricted,168,14.5,14.5
+five algal studies,strict,source excluded (same peak),168,13.5,13.5
+five algal studies,strict,ion rule,168,4.0,4.0
+five algal studies,strict,ion rule + source excluded,168,3.0,3.0
+five algal studies,strict,ion rule + source excluded anywhere,168,3.0,3.0
+five algal studies,strict,ion rule (galactolipid [M-H]- allowed) + source excluded,168,7.0,7.0
+five algal studies,lenient,unrestricted,168,40.0,38.0
+five algal studies,lenient,source excluded (same peak),168,38.0,37.0
+five algal studies,lenient,ion rule,168,17.5,16.5
+five algal studies,lenient,ion rule + source excluded,168,14.5,14.5
+five algal studies,lenient,ion rule + source excluded anywhere,168,14.5,14.5
+five algal studies,lenient,ion rule (galactolipid [M-H]- allowed) + source excluded,168,19.5,19.5
+cocoa control,primary,unrestricted,17,0.0,0.0
+cocoa control,primary,source excluded (same peak),17,0.0,0.0
+cocoa control,primary,ion rule,17,0.0,0.0
+cocoa control,primary,ion rule + source excluded,17,0.0,0.0
+cocoa control,primary,ion rule + source excluded anywhere,17,0.0,0.0
+cocoa control,primary,ion rule (galactolipid [M-H]- allowed) + source excluded,17,0.0,0.0
+cocoa control,strict,unrestricted,17,0.0,0.0
+cocoa control,strict,source excluded (same peak),17,0.0,0.0
+cocoa control,strict,ion rule,17,0.0,0.0
+cocoa control,strict,ion rule + source excluded,17,0.0,0.0
+cocoa control,strict,ion rule + source excluded anywhere,17,0.0,0.0
+cocoa control,strict,ion rule (galactolipid [M-H]- allowed) + source excluded,17,0.0,0.0
+cocoa control,lenient,unrestricted,17,4.0,4.0
+cocoa control,lenient,source excluded (same peak),17,4.0,4.0
+cocoa control,lenient,ion rule,17,3.0,3.0
+cocoa control,lenient,ion rule + source excluded,17,3.0,3.0
+cocoa control,lenient,ion rule + source excluded anywhere,17,3.0,3.0
+cocoa control,lenient,ion rule (galactolipid [M-H]- allowed) + source excluded,17,3.0,3.0

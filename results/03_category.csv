@@ -1,0 +1,83 @@
+study,subset,by,value,rows,heldout_agree,released_agree,formulas,heldout_agree_formulas,released_agree_formulas
+Calderon 2024,consistent,all,all,35,35,35,33,33,33
+Calderon 2024,consistent,category,Glycerolipids,15,15,15,15,15,15
+Calderon 2024,consistent,category,Glycerophospholipids,17,17,17,15,15,15
+Calderon 2024,consistent,category,Sphingolipids,3,3,3,3,3,3
+Calderon 2024,consistent,group,other,35,35,35,33,33,33
+Calderon 2024,recovered primary,all,all,33,33,33,31,31,31
+Calderon 2024,recovered primary,category,Glycerolipids,15,15,15,15,15,15
+Calderon 2024,recovered primary,category,Glycerophospholipids,16,16,16,14,14,14
+Calderon 2024,recovered primary,category,Sphingolipids,2,2,2,2,2,2
+Calderon 2024,recovered primary,group,other,33,33,33,31,31,31
+Bianco 2024,consistent,all,all,55,55,55,55,55,55
+Bianco 2024,consistent,category,Fatty Acyls,11,11,11,11,11,11
+Bianco 2024,consistent,category,Glycerolipids,13,13,13,13,13,13
+Bianco 2024,consistent,category,Glycerophospholipids,31,31,31,31,31,31
+Bianco 2024,consistent,group,SQDG,12,12,12,12,12,12
+Bianco 2024,consistent,group,other,43,43,43,43,43,43
+Bianco 2024,recovered primary,all,all,31,31,31,31,31,31
+Bianco 2024,recovered primary,category,Fatty Acyls,8,8,8,8,8,8
+Bianco 2024,recovered primary,category,Glycerolipids,5,5,5,5,5,5
+Bianco 2024,recovered primary,category,Glycerophospholipids,18,18,18,18,18,18
+Bianco 2024,recovered primary,group,SQDG,5,5,5,5,5,5
+Bianco 2024,recovered primary,group,other,26,26,26,26,26,26
+Krismer 2015,consistent,all,all,17,10,15,16,9,14
+Krismer 2015,consistent,category,Glycerolipids,17,10,15,16,9,14
+Krismer 2015,consistent,group,DGDG,4,4,4,4,4,4
+Krismer 2015,consistent,group,MGDG,2,2,2,1,1,1
+Krismer 2015,consistent,group,betaine,11,4,9,11,4,9
+Krismer 2015,recovered primary,all,all,17,10,15,16,9,14
+Krismer 2015,recovered primary,category,Glycerolipids,17,10,15,16,9,14
+Krismer 2015,recovered primary,group,DGDG,4,4,4,4,4,4
+Krismer 2015,recovered primary,group,MGDG,2,2,2,1,1,1
+Krismer 2015,recovered primary,group,betaine,11,4,9,11,4,9
+Shanta 2020,consistent,all,all,80,70,77,51,43,49
+Shanta 2020,consistent,category,Glycerolipids,80,70,77,51,43,49
+Shanta 2020,consistent,group,DGDG,30,26,28,15,13,14
+Shanta 2020,consistent,group,MGDG,5,5,5,3,3,3
+Shanta 2020,consistent,group,betaine,10,4,9,10,4,9
+Shanta 2020,consistent,group,other,35,35,35,23,23,23
+Shanta 2020,recovered primary,all,all,34,29,33,25,20,24
+Shanta 2020,recovered primary,category,Glycerolipids,34,29,33,25,20,24
+Shanta 2020,recovered primary,group,DGDG,23,21,22,15,13,14
+Shanta 2020,recovered primary,group,MGDG,4,4,4,3,3,3
+Shanta 2020,recovered primary,group,betaine,6,3,6,6,3,6
+Shanta 2020,recovered primary,group,other,1,1,1,1,1,1
+Li 2022,consistent,all,all,73,64,69,59,50,55
+Li 2022,consistent,category,Glycerolipids,73,64,69,59,50,55
+Li 2022,consistent,group,DGDG,12,12,12,11,11,11
+Li 2022,consistent,group,MGDG,16,12,13,12,8,9
+Li 2022,consistent,group,other,45,40,44,36,31,35
+Li 2022,recovered primary,all,all,15,14,15,14,13,14
+Li 2022,recovered primary,category,Glycerolipids,15,14,15,14,13,14
+Li 2022,recovered primary,group,DGDG,4,4,4,4,4,4
+Li 2022,recovered primary,group,MGDG,4,4,4,4,4,4
+Li 2022,recovered primary,group,other,7,6,7,6,5,6
+five algal studies,consistent,all,all,260,234,251,163,142,156
+five algal studies,consistent,category,Fatty Acyls,11,11,11,11,11,11
+five algal studies,consistent,category,Glycerolipids,198,172,189,103,82,96
+five algal studies,consistent,category,Glycerophospholipids,48,48,48,46,46,46
+five algal studies,consistent,category,Sphingolipids,3,3,3,3,3,3
+five algal studies,consistent,group,DGDG,46,42,44,15,13,14
+five algal studies,consistent,group,MGDG,23,19,20,13,9,10
+five algal studies,consistent,group,SQDG,12,12,12,12,12,12
+five algal studies,consistent,group,betaine,21,8,18,15,5,13
+five algal studies,consistent,group,other,158,153,157,108,103,107
+five algal studies,recovered primary,all,all,130,117,127,101,89,98
+five algal studies,recovered primary,category,Fatty Acyls,8,8,8,8,8,8
+five algal studies,recovered primary,category,Glycerolipids,86,73,83,59,47,56
+five algal studies,recovered primary,category,Glycerophospholipids,34,34,34,32,32,32
+five algal studies,recovered primary,category,Sphingolipids,2,2,2,2,2,2
+five algal studies,recovered primary,group,DGDG,31,29,30,15,13,14
+five algal studies,recovered primary,group,MGDG,10,10,10,5,5,5
+five algal studies,recovered primary,group,SQDG,5,5,5,5,5,5
+five algal studies,recovered primary,group,betaine,17,7,15,14,5,12
+five algal studies,recovered primary,group,other,67,66,67,62,61,62
+cocoa control,consistent,all,all,16,16,16,13,13,13
+cocoa control,consistent,category,Glycerolipids,7,7,7,7,7,7
+cocoa control,consistent,category,Glycerophospholipids,9,9,9,6,6,6
+cocoa control,consistent,group,other,16,16,16,13,13,13
+cocoa control,recovered primary,all,all,16,16,16,13,13,13
+cocoa control,recovered primary,category,Glycerolipids,7,7,7,7,7,7
+cocoa control,recovered primary,category,Glycerophospholipids,9,9,9,6,6,6
+cocoa control,recovered primary,group,other,16,16,16,13,13,13
